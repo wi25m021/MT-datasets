@@ -1,0 +1,1034 @@
+run_id,prompt_id,backend,repetition,expected_answer,output_text
+7e13df5e-0f08-49b8-964d-2afbdea1e6a3,L1-yesno-3,aicore,0,No,no
+76091d15-8f94-41fc-a701-7c226e117882,L1-yesno-3,aicore,1,No,no
+37ef082b-83ee-45cb-b76a-928953af3bf0,L1-yesno-3,litert,0,No,no
+f6599593-6010-4f61-bd8c-8ecf5029f091,L1-yesno-3,litert,1,No,no
+79ddeb5f-c47b-4008-a966-2455fe33e3d7,L3-yesno-2,litert,0,No,no
+692aa69b-e5ad-4a4a-afe0-423d89c125e3,L3-yesno-2,litert,1,No,no
+c1cbb92e-2124-447f-8cbc-f2ea8161a364,L3-yesno-2,aicore,0,No,no
+98056b0f-7f86-4a2e-b850-746ceb8a58a7,L3-yesno-2,aicore,1,No,no
+945c3a89-750b-4c7a-a6c3-391203f43738,L1-summary-4,aicore,0,,"Based on the provided text, which is a **Second Amendment** to a Co-Branding Agreement, the document itself does not detail the *main obligations* of the parties. Instead, it focuses on **modifying** existing terms.
+
+Therefore, the summary of the *obligations* is inferred from the purpose of the amendment:
+
+* **Modify Existing Agreement:** The primary purpose of this amendment is to further amend and modify specific provisions of the original Co-Branding Agreement.
+* **Adopt New Terms:** The parties are agreeing to adopt the new language inserted in place of the deleted Section 2. A. and B.
+* **Supremacy Clause:** Any provision in this Second Amendment that conflicts with the original Agreement will prevail and govern.
+* **Ratification of Original Terms:** All other terms and provisions of the original Agreement remain ratified and confirmed.
+* **Execution:** The parties are formally executing this amendment to bind themselves to the new terms."
+3893a189-b308-4c14-a65f-6bde756a97f0,L1-summary-4,aicore,1,,"Based on the provided text, which is a **Second Amendment** to a Co-Branding Agreement, the document itself does not detail the *main obligations* of the parties. Instead, it focuses on **modifying** existing terms.
+
+Therefore, the summary of the *obligations* is inferred from the purpose of the amendment:
+
+* **Modify Existing Agreement:** The primary purpose of this amendment is to further amend and modify specific provisions of the original Co-Branding Agreement.
+* **Adopt New Terms:** The parties are agreeing to adopt the new language inserted in place of the deleted Section 2. A. and B.
+* **Supremacy Clause:** Any provision in this Second Amendment that conflicts with the original Agreement will prevail and govern.
+* **Ratification of Original Terms:** All other terms and provisions of the original Agreement remain ratified and confirmed.
+* **Execution:** The parties are formally executing this amendment to bind themselves to the new terms."
+f54cb49a-693d-4831-a5c7-dd82fbd2b13d,L1-summary-4,litert,0,,"Based on the provided text, which is a **Second Amendment to a Co-Branding Agreement**, the main obligations of the parties are not detailed in the excerpt itself. This amendment primarily focuses on **modifying** existing terms of the original agreement.
+
+Therefore, the summary of the *main obligations* is limited to what the amendment *does* to the existing agreement:
+
+* **To modify specific provisions:** The primary purpose of this amendment is to alter certain sections (specifically Section 2. A. and B. of the original Agreement).
+* **To establish governing terms:** The parties agree that the terms of this Second Amendment will prevail if they conflict with the original Co-Branding Agreement.
+* **To ratify the original agreement:** All other provisions of the original Co-Branding Agreement remain in effect unless specifically changed by this Amendment.
+* **To agree to the changes:** Both PC QUOTE, INC. and A.B. Watley, Inc. are formally agreeing to the specific changes outlined in the inserted language (indicated by `[***]`).
+* **To execute the amendment:** Both parties must sign and execute this document to make the modifications legally binding."
+94d1c558-9852-4266-87a4-b10e928eea26,L1-summary-4,litert,1,,"Based on the provided text, which is a **Second Amendment to a Co-Branding Agreement**, the main obligations of the parties are not detailed in the excerpt itself. This amendment primarily focuses on **modifying** existing terms of the original agreement.
+
+Therefore, the summary of the *main obligations* is limited to what the amendment *does* to the existing agreement:
+
+* **To modify specific provisions:** The primary purpose of this amendment is to alter certain sections (specifically Section 2. A. and B. of the original Agreement).
+* **To establish governing terms:** The parties agree that the terms of this Second Amendment will prevail if they conflict with the original Co-Branding Agreement.
+* **To ratify the original agreement:** All other provisions of the original Co-Branding Agreement remain in effect unless specifically changed by this Amendment.
+* **To agree to the changes:** Both PC QUOTE, INC. and A.B. Watley, Inc. are formally agreeing to the specific changes outlined in the inserted language (indicated by `[***]`).
+* **To execute the amendment:** Both parties must sign and execute this document to make the modifications legally binding."
+39510d28-0311-471a-a0c5-dac77c4260c8,L1-yesno-2,litert,0,No,no
+3c1d8923-f6d1-479d-9578-1f0b9d8d4d69,L1-yesno-2,litert,1,No,no
+251be2f1-2d5b-467c-bd57-b472f0cebad9,L1-yesno-2,aicore,0,No,no
+cbd15454-f1c3-4bcf-8fe4-c47db709556c,L1-yesno-2,aicore,1,No,no
+c8b19bb1-e587-4938-b404-2f1497c73efc,L2-summary-3,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Party A's Support and Facilitation:** Party A will support and guarantee the project's construction and development by providing preferential policies, all-round services, and coordinating relevant government departments to accelerate progress.
+* **Party B's Investment and Execution:** Party B is obligated to invest and build the 50MWp photovoltaic power generation project, utilizing its resources (funds, talent, technology) to accelerate preliminary work and ensure early completion.
+* **Mutual Benefit Focus:** Both parties aim for a ""win-win"" outcome, with Party B promising to promote local energy savings, emission reduction, increase local fiscal revenue, enhance villagers' income, and increase employment.
+* **Land and Local Compliance:** Party B must ensure the land nature is not changed for the project, and local obligations regarding the use of commercial crops, local employment priority, and the adoption of local building materials must be met.
+* **Foreign Investment Support:** Party A will offer preferential policies to Party B to facilitate the registration of a foreign-funded company in Fenyi County before project implementation."
+1f0b2274-8476-4f8c-a359-9b78f763b4ac,L2-summary-3,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Party A's Support and Facilitation:** Party A will support and guarantee the project's construction and development by providing preferential policies, all-round services, and coordinating relevant government departments to accelerate progress.
+* **Party B's Investment and Execution:** Party B is obligated to invest and build the 50MWp photovoltaic power generation project, utilizing its resources (funds, talent, technology) to accelerate preliminary work and ensure early completion.
+* **Mutual Benefit Focus:** Both parties aim for a ""win-win"" outcome, with Party B promising to promote local energy savings, emission reduction, increase local fiscal revenue, enhance villagers' income, and increase employment.
+* **Land and Local Compliance:** Party B must ensure the land nature is not changed for the project, and local obligations regarding the use of commercial crops, local employment priority, and the adoption of local building materials must be met.
+* **Foreign Investment Support:** Party A will offer preferential policies to Party B to facilitate the registration of a foreign-funded company in Fenyi County before project implementation."
+33337adf-bc94-48f7-b5a4-cda4f99d7baa,L2-summary-3,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Party A's Support and Guarantee:** Party A will support and guarantee the construction and development of the 50MWp photovoltaic project, providing preferential policies and all-round services for preliminary work, construction, and grid-connection, and actively coordinating relevant departments to accelerate progress.
+* **Party B's Investment and Contribution:** Party B is obligated to invest and build the 50MWp project, and must utilize its advantages in funds, talent, and technology to accelerate preliminary work and ensure early completion.
+* **Mutual Coordination and Acceptance:** Party A agrees to accept Party B's cooperation agreement and will actively coordinate the local government (Yangqiao Town) to perform its relevant responsibilities.
+* **Environmental and Local Benefits Commitment (Party B):** Party B promises not to change the land nature for the project, will implement comprehensive development according to national stipulations (including interplanting crops), and will prioritize local employment and use local building materials.
+* **Foreign Investment Facilitation (Party A):** Party A will offer preferential policies to Party B for registering a foreign-funded company in Fenyi County before project implementation."
+cccb766c-ace9-4aa8-96b5-3026a2b4f5af,L2-summary-3,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Party A's Support and Guarantee:** Party A will support and guarantee the construction and development of the 50MWp photovoltaic project, providing preferential policies and all-round services for preliminary work, construction, and grid-connection, and actively coordinating relevant departments to accelerate progress.
+* **Party B's Investment and Contribution:** Party B is obligated to invest and build the 50MWp project, and must utilize its advantages in funds, talent, and technology to accelerate preliminary work and ensure early completion.
+* **Mutual Coordination and Acceptance:** Party A agrees to accept Party B's cooperation agreement and will actively coordinate the local government (Yangqiao Town) to perform its relevant responsibilities.
+* **Environmental and Local Benefits Commitment (Party B):** Party B promises not to change the land nature for the project, will implement comprehensive development according to national stipulations (including interplanting crops), and will prioritize local employment and use local building materials.
+* **Foreign Investment Facilitation (Party A):** Party A will offer preferential policies to Party B for registering a foreign-funded company in Fenyi County before project implementation."
+8b4c340e-a753-4ad0-bd25-de2f9916ed4c,L5-summary-2,litert,0,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" detailed in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation as set forth in Exhibit A, at a rate of $400 per hour (with a 19-hour monthly cap), subject to standard payroll and withholding requirements.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding Company's proprietary information and must irrevocably assign all intellectual property (Inventions) conceived or developed during the Services to the Company.
+* **Reporting and Documentation:** The Consultant must keep the Company advised of their progress and prepare written reports on the Services, with all such reports being the sole property of the Company.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants they have no conflicts of interest that would prevent them from fulfilling their obligations under the Agreement."
+de8bd68b-6806-4c73-9dc1-742dae2f04a7,L5-summary-2,litert,1,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" detailed in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation as set forth in Exhibit A, at a rate of $400 per hour (with a 19-hour monthly cap), subject to standard payroll and withholding requirements.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding Company's proprietary information and must irrevocably assign all intellectual property (Inventions) conceived or developed during the Services to the Company.
+* **Reporting and Documentation:** The Consultant must keep the Company advised of their progress and prepare written reports on the Services, with all such reports being the sole property of the Company.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants they have no conflicts of interest that would prevent them from fulfilling their obligations under the Agreement."
+509bb848-534f-467e-b1c2-3c2ffab5bccc,L5-summary-2,aicore,0,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" outlined in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation at a rate of \$400 per hour, subject to a 19-hour monthly cap, and in accordance with the Company's payroll schedule.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding all Company Confidential Information and must irrevocably assign all intellectual property (Inventions) developed during the Services to the Company.
+* **Reporting and Cooperation:** The Consultant must keep the Company advised on their progress and prepare written reports as reasonably requested by the Company, with all such reports becoming the Company's sole property.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants that they have no conflicting obligations that would prevent them from fulfilling their duties."
+2f21a0c3-6b5b-46cc-8bf2-02c21c5f1a6b,L5-summary-2,aicore,1,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" outlined in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation at a rate of \$400 per hour, subject to a 19-hour monthly cap, and in accordance with the Company's payroll schedule.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding all Company Confidential Information and must irrevocably assign all intellectual property (Inventions) developed during the Services to the Company.
+* **Reporting and Cooperation:** The Consultant must keep the Company advised on their progress and prepare written reports as reasonably requested by the Company, with all such reports becoming the Company's sole property.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants that they have no conflicting obligations that would prevent them from fulfilling their duties."
+88e76467-11d3-49c5-8ff6-dd971d0bfd04,L3-summary-1,aicore,0,,"Here are the main obligations of the parties in the Sponsorship Agreement, summarized in five bullet points:
+
+* **Sponsor Obligation (SLD):** To pay American Champion Media, Inc. (ACM) a total of US$400,000.00 for the sponsorship components, payable 180 days after the Event.
+* **Sponsor Obligation (SLD):** To submit any third-party display materials for ACM's approval at least five days prior to the event.
+* **Sponsor Obligation (SLD):** To deliver all agreed-upon display materials to the Tian He Stadium at least two days prior to the event.
+* **Sponsor Obligation (SLD):** To retain all rights under copyright and trademark laws pertaining to its own intellectual property.
+* **ACM Obligation:** To retain all rights under copyright and trademark laws for the Event's intellectual property and require written approval for the use of video/audio excerpts."
+6818ea30-dacb-4295-8302-4dbd0f21cd51,L3-summary-1,aicore,1,,"Here are the main obligations of the parties in the Sponsorship Agreement, summarized in five bullet points:
+
+* **Sponsor Obligation (SLD):** To pay American Champion Media, Inc. (ACM) a total of US$400,000.00 for the sponsorship components, payable 180 days after the Event.
+* **Sponsor Obligation (SLD):** To submit any third-party display materials for ACM's approval at least five days prior to the event.
+* **Sponsor Obligation (SLD):** To deliver all agreed-upon display materials to the Tian He Stadium at least two days prior to the event.
+* **Sponsor Obligation (SLD):** To retain all rights under copyright and trademark laws pertaining to its own intellectual property.
+* **ACM Obligation:** To retain all rights under copyright and trademark laws for the Event's intellectual property and require written approval for the use of video/audio excerpts."
+3dfb8340-ce61-46f5-8558-a91f3d9d07de,L3-summary-1,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Obligation (SLD):** To pay ACM a total of US$400,000.00 for the sponsorship components, payable 180 days from the Event date.
+* **Sponsor Obligation (SLD):** To submit third-party display materials for ACM's approval at least five days prior to the event.
+* **Sponsor Obligation (SLD):** To deliver all agreed-upon display materials to the Tian He Stadium at least two days prior to the event.
+* **ACM Obligation:** To provide the Event production and retain all rights to the Event's intellectual property, requiring written approval for the use of video/audio excerpts.
+* **General Obligation:** Both parties agree that the terms of this Agreement are binding on their successors and assigns, and the agreement governs the entire subject matter."
+d6598166-fd40-4e4c-a70a-e13bb13b959a,L3-summary-1,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Obligation (SLD):** To pay ACM a total of US$400,000.00 for the sponsorship components, payable 180 days from the Event date.
+* **Sponsor Obligation (SLD):** To submit third-party display materials for ACM's approval at least five days prior to the event.
+* **Sponsor Obligation (SLD):** To deliver all agreed-upon display materials to the Tian He Stadium at least two days prior to the event.
+* **ACM Obligation:** To provide the Event production and retain all rights to the Event's intellectual property, requiring written approval for the use of video/audio excerpts.
+* **General Obligation:** Both parties agree that the terms of this Agreement are binding on their successors and assigns, and the agreement governs the entire subject matter."
+cf23934e-0770-4fab-81a0-c8a94d898fef,L1-summary-3,litert,0,,"Here are the main obligations of the parties in the contract:
+
+* **Joint Filing Obligation:** The signatories agree to jointly file a statement on Schedule 13D (including amendments and Schedule 13G statements) regarding the Common Stock of Macy's, Inc.
+* **Responsibility for Timely Filing:** Each signatory is responsible for ensuring the timely filing of any required amendments.
+* **Responsibility for Accuracy (Self):** Each signatory is responsible for the completeness and accuracy of the information concerning themselves or the document they are signing.
+* **Limitation on Accuracy Responsibility:** Each signatory is *not* responsible for the completeness and accuracy of the information concerning the other parties.
+* **Agreement to Include as Exhibit:** The agreement itself can be included as an exhibit to the joint filing."
+8609a4dc-2854-4f03-b90f-373c3152b013,L1-summary-3,litert,1,,"Here are the main obligations of the parties in the contract:
+
+* **Joint Filing Obligation:** The signatories agree to jointly file a statement on Schedule 13D (including amendments and Schedule 13G statements) regarding the Common Stock of Macy's, Inc.
+* **Responsibility for Timely Filing:** Each signatory is responsible for ensuring the timely filing of any required amendments.
+* **Responsibility for Accuracy (Self):** Each signatory is responsible for the completeness and accuracy of the information concerning themselves or the document they are signing.
+* **Limitation on Accuracy Responsibility:** Each signatory is *not* responsible for the completeness and accuracy of the information concerning the other parties.
+* **Agreement to Include as Exhibit:** The agreement itself can be included as an exhibit to the joint filing."
+2fb70a40-297a-497c-84d8-3fad1aa36fc7,L1-summary-3,aicore,0,,"Here are the main obligations of the parties in the contract:
+
+* **Joint Filing Obligation:** The signatories agree to jointly file a statement on Schedule 13D (including amendments and Schedule 13G statements) regarding the Common Stock of Macy's, Inc.
+* **Responsibility for Timely Filing:** Each signatory is responsible for ensuring the timely filing of any amendments to the joint statement.
+* **Responsibility for Accuracy (Self):** Each signatory is responsible for the completeness and accuracy of the information concerning themselves or what is contained in their portion of the filing.
+* **Limitation of Liability (Other Parties):** Each signatory is *not* responsible for the completeness and accuracy of the information concerning the other parties.
+* **Agreement Inclusion:** The agreement itself may be included as an exhibit to the joint filing."
+9afea35a-178f-423d-9570-e9c9d65a504b,L1-summary-3,aicore,1,,"Here are the main obligations of the parties in the contract:
+
+* **Joint Filing Obligation:** The signatories agree to jointly file a statement on Schedule 13D (including amendments and Schedule 13G statements) regarding the Common Stock of Macy's, Inc.
+* **Responsibility for Timely Filing:** Each signatory is responsible for ensuring the timely filing of any amendments to the joint statement.
+* **Responsibility for Accuracy (Self):** Each signatory is responsible for the completeness and accuracy of the information concerning themselves or what is contained in their portion of the filing.
+* **Limitation of Liability (Other Parties):** Each signatory is *not* responsible for the completeness and accuracy of the information concerning the other parties.
+* **Agreement Inclusion:** The agreement itself may be included as an exhibit to the joint filing."
+9f20fbc3-cd73-4fd5-b99d-9043374da645,L1-extract-4,aicore,0,"HPS INVESTMENT PARTNERS, LCC; HPS MEZZANINE PARTNERS II, LLC; HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.; MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II; HPS MEZZANINE PARTNERS II GP, L.P.; MEZZANINE PARTNERS II, L.P.; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L II","HPS INVESTMENT PARTNERS, LLC
+HPS MEZZANINE PARTNERS II, LLC
+HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.
+MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.
+HPS Mezzanine Partners II, LLC
+HPS Investment Partners, LLC
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II"
+8c0511d3-93ef-42ce-9116-3b702c00acb8,L1-extract-4,aicore,1,"HPS INVESTMENT PARTNERS, LCC; HPS MEZZANINE PARTNERS II, LLC; HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.; MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II; HPS MEZZANINE PARTNERS II GP, L.P.; MEZZANINE PARTNERS II, L.P.; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L II","HPS INVESTMENT PARTNERS, LLC
+HPS MEZZANINE PARTNERS II, LLC
+HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.
+MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.
+HPS Mezzanine Partners II, LLC
+HPS Investment Partners, LLC
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II"
+6999debe-6131-4aa4-bc0a-d2802d31d797,L1-extract-4,litert,0,"HPS INVESTMENT PARTNERS, LCC; HPS MEZZANINE PARTNERS II, LLC; HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.; MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II; HPS MEZZANINE PARTNERS II GP, L.P.; MEZZANINE PARTNERS II, L.P.; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L II","HPS INVESTMENT PARTNERS, LLC
+HPS MEZZANINE PARTNERS II, LLC
+HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.
+MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.
+HPS Mezzanine Partners II, LLC
+HPS Investment Partners, LLC
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II"
+b68be08a-ea57-4dc8-a249-5d9155b36879,L1-extract-4,litert,1,"HPS INVESTMENT PARTNERS, LCC; HPS MEZZANINE PARTNERS II, LLC; HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.; MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L; MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II; HPS MEZZANINE PARTNERS II GP, L.P.; MEZZANINE PARTNERS II, L.P.; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L; MEZZANINE PARTNERS II ONSHORE LUX S.À R.L II","HPS INVESTMENT PARTNERS, LLC
+HPS MEZZANINE PARTNERS II, LLC
+HPS MEZZANINE PARTNERS II OFFSHORE GP, L.P.
+MEZZANINE PARTNERS - OFFSHORE INVESTMENT MASTER FUND II, L.P.
+HPS Mezzanine Partners II, LLC
+HPS Investment Partners, LLC
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L
+MEZZANINE PARTNERS II OFFSHORE LUX S.À R.L II"
+d55c15a5-f2d5-4ad4-9413-0ffa9ad615d8,L2-summary-1,litert,0,,"Here is a summary of the main obligations of the parties in the contract:
+
+* **Termination of Original Agreement:** Both parties agree that the Domain Name License Agreement dated May 8, 2008 (the ""Original Agreement"") shall terminate effective as of the date this Termination Agreement is executed.
+* **Waiver of Surviving Provisions:** Upon termination, all provisions of the Original Agreement shall cease to have any further force or effect.
+* **Agreement Finality:** This Termination Agreement constitutes the complete and entire agreement between the parties regarding the termination.
+* **Governing Law:** The Termination Agreement will be governed by the laws of the People's Republic of China (PRC).
+* **Binding Effect:** The agreement is binding upon the parties and their respective successors and assigns."
+8847277c-5c88-4b26-af02-b2bdf8b40623,L2-summary-1,litert,1,,"Here is a summary of the main obligations of the parties in the contract:
+
+* **Termination of Original Agreement:** Both parties agree that the Domain Name License Agreement dated May 8, 2008 (the ""Original Agreement"") shall terminate effective as of the date this Termination Agreement is executed.
+* **Waiver of Surviving Provisions:** Upon termination, all provisions of the Original Agreement shall cease to have any further force or effect.
+* **Agreement Finality:** This Termination Agreement constitutes the complete and entire agreement between the parties regarding the termination.
+* **Governing Law:** The Termination Agreement will be governed by the laws of the People's Republic of China (PRC).
+* **Binding Effect:** The agreement is binding upon the parties and their respective successors and assigns."
+a1972fe7-b628-4d30-9372-593703306eb0,L2-summary-1,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Termination of Original Agreement:** Both parties agree that the Domain Name License Agreement dated May 8, 2008 (the ""Original Agreement"") shall terminate effective as of the date this Termination Agreement is executed.
+* **Waiver of Surviving Provisions:** Upon termination, all provisions of the Original Agreement shall cease to have any further force or effect.
+* **Agreement Finality:** This Termination Agreement constitutes the complete and entire agreement between the parties regarding the termination.
+* **Governing Law:** The agreement will be governed by the laws of the People's Republic of China (PRC).
+* **Binding Effect:** The Termination Agreement is binding on the parties, their successors, and their respective assigns."
+b9ddd784-136b-4a52-a6c2-54a82c2e19b9,L2-summary-1,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Termination of Original Agreement:** Both parties agree that the Domain Name License Agreement dated May 8, 2008 (the ""Original Agreement"") shall terminate effective as of the date this Termination Agreement is executed.
+* **Waiver of Surviving Provisions:** Upon termination, all provisions of the Original Agreement shall cease to have any further force or effect.
+* **Agreement Finality:** This Termination Agreement constitutes the complete and entire agreement between the parties regarding the termination.
+* **Governing Law:** The agreement will be governed by the laws of the People's Republic of China (PRC).
+* **Binding Effect:** The Termination Agreement is binding on the parties, their successors, and their respective assigns."
+bc069604-f295-40c9-b79b-f224818e1eb5,L4-summary-2,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Professional's Endorsement Obligation:** The Professional must exclusively endorse and use Haley brand apparel (shirts, vests, jackets, etc.) in play, practice, exhibits, clinics, and other public events open to the media.
+* **Grant of Image Rights:** The Professional grants the Company the exclusive worldwide right and license to use their name, likeness, and other identifying materials in connection with the promotion, sale, and distribution of Haley apparel.
+* **Availability for Promotion:** The Professional must be available upon reasonable written request (at least 30 days' notice) to pose for print ads, commercials, or attend promotional events, for which the Company will cover reasonable expenses.
+* **Wardrobe Selection:** The Professional must have the opportunity to select from semi-annual golf sportswear collections for a wardrobe at the Company's expense, while the Company can place its logo on selected apparel.
+* **Term and Termination:** The agreement has a defined term, and the Company reserves the right to terminate the agreement if the Professional becomes a non-exempt PGA Tour player, or if either party fails to meet obligations and fails to cure the default within 30 days"
+525a48e3-b3aa-479b-ac9d-91ffea6b97d5,L4-summary-2,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Professional's Endorsement Obligation:** The Professional must exclusively endorse and use Haley brand apparel (shirts, vests, jackets, etc.) in play, practice, exhibits, clinics, and other public events open to the media.
+* **Grant of Image Rights:** The Professional grants the Company the exclusive worldwide right and license to use their name, likeness, and other identifying materials in connection with the promotion, sale, and distribution of Haley apparel.
+* **Availability for Promotion:** The Professional must be available upon reasonable written request (at least 30 days' notice) to pose for print ads, commercials, or attend promotional events, for which the Company will cover reasonable expenses.
+* **Wardrobe Selection:** The Professional must have the opportunity to select from semi-annual golf sportswear collections for a wardrobe at the Company's expense, while the Company can place its logo on selected apparel.
+* **Term and Termination:** The agreement has a defined term, and the Company reserves the right to terminate the agreement if the Professional becomes a non-exempt PGA Tour player, or if either party fails to meet obligations and fails to cure the default within 30 days"
+3d4e52c8-ebfd-4594-b336-dbb30fb2c949,L4-summary-2,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Professional's Endorsement Obligation:** The Professional must exclusively endorse and use Haley brand apparel (shirts, vests, jackets, etc.) in play, practice, exhibits, clinics, and other media/public events related to men's apparel.
+* **Grant of Image Rights:** The Professional grants the Company the exclusive worldwide right and license to use their name, likeness, and other identifying materials in connection with the promotion, sale, and distribution of Haley apparel.
+* **Availability for Promotional Materials:** The Professional must make themselves available for promotional materials (photos, commercials, events) upon reasonable written request from the Company, for which the Company will cover reasonable travel, lodging, and meal expenses.
+* **Wardrobe Selection:** The Professional has the opportunity to select from semi-annual golf sportswear collections for their wardrobe at the Company's expense, while the Company can place its logo on selected apparel.
+* **Compensation and Term:** The Professional is entitled to specific compensation (details in Section 3, not fully detailed here) and the agreement is subject to a defined term, with provisions for termination if the Professional becomes a non-exempt PGA Tour player or if"
+21d28333-1b9b-4b51-847f-59102f4495d6,L4-summary-2,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Professional's Endorsement Obligation:** The Professional must exclusively endorse and use Haley brand apparel (shirts, vests, jackets, etc.) in play, practice, exhibits, clinics, and other media/public events related to men's apparel.
+* **Grant of Image Rights:** The Professional grants the Company the exclusive worldwide right and license to use their name, likeness, and other identifying materials in connection with the promotion, sale, and distribution of Haley apparel.
+* **Availability for Promotional Materials:** The Professional must make themselves available for promotional materials (photos, commercials, events) upon reasonable written request from the Company, for which the Company will cover reasonable travel, lodging, and meal expenses.
+* **Wardrobe Selection:** The Professional has the opportunity to select from semi-annual golf sportswear collections for their wardrobe at the Company's expense, while the Company can place its logo on selected apparel.
+* **Compensation and Term:** The Professional is entitled to specific compensation (details in Section 3, not fully detailed here) and the agreement is subject to a defined term, with provisions for termination if the Professional becomes a non-exempt PGA Tour player or if"
+6e7ed6ee-39ff-4c8d-aefb-fa1ae677aa4c,L5-yesno-4,litert,0,Yes,yes
+6df5bc7c-6b2e-416d-b2f1-3826981abf81,L5-yesno-4,litert,1,Yes,yes
+df59b188-e0bd-4198-987c-0c0ae96cc20c,L5-yesno-4,aicore,0,Yes,yes
+4361656c-1361-49c7-94a6-5c1a1ddad8f5,L5-yesno-4,aicore,1,Yes,yes
+88f71a7c-d14a-433a-a87e-fccba1dab856,L4-yesno-4,aicore,0,No,no
+7588c094-908a-4cc7-9f58-ea0a65399f0f,L4-yesno-4,aicore,1,No,no
+d396647b-cc79-4342-bfee-fdc6817418a1,L4-yesno-4,litert,0,No,no
+fe9bb47a-7f6b-4a52-8a51-c37f39ee880b,L4-yesno-4,litert,1,No,no
+101fa84b-279f-4485-9ac1-8772124ced4f,L3-yesno-3,litert,0,No,no
+2e2dd25f-9d79-4c06-bc55-ab47e30677b3,L3-yesno-3,litert,1,No,no
+0f6d3cd8-d3e4-454c-a845-ffc19e61281e,L3-yesno-3,aicore,0,No,no
+22d78466-f9e1-4eb1-874e-27abe039873b,L3-yesno-3,aicore,1,No,no
+1bb16293-c98b-4e75-bfc1-e2df06839e54,L5-summary-3,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Seattle Software Developers (Developer) Obligation:** To develop and deliver the specified features for the Pelican Delivers software, including POS integration, Google Maps API, payment processing, ID verification, reporting, driver app improvements, and a customer-facing web application, within the estimated six-month timeline.
+* **Pelican Delivers (Client) Obligation:** To pay the total contract fee of $279,000.00 according to the specified payment schedule (20% deposits and milestone payments).
+* **Pelican Delivers (Client) Obligation:** To provide necessary access and information (e.g., dispensary owner details, license information) to facilitate the integration and verification processes required for the application features.
+* **Seattle Software Developers (Developer) Obligation:** To build and maintain the specified features, including the customer portal functionality (search, ordering, payment linking), the driver companion app (iOS), and the integration with the dispensary POS system.
+* **Both Parties Obligation:** To adhere to the terms outlined in the Statement of Work (Appendix A) and execute the Agreement as of the Effective Date."
+b228aa63-b3d3-46aa-99b4-b4aace25cc69,L5-summary-3,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Seattle Software Developers (Developer) Obligation:** To develop and deliver the specified features for the Pelican Delivers software, including POS integration, Google Maps API, payment processing, ID verification, reporting, driver app improvements, and a customer-facing web application, within the estimated six-month timeline.
+* **Pelican Delivers (Client) Obligation:** To pay the total contract fee of $279,000.00 according to the specified payment schedule (20% deposits and milestone payments).
+* **Pelican Delivers (Client) Obligation:** To provide necessary access and information (e.g., dispensary owner details, license information) to facilitate the integration and verification processes required for the application features.
+* **Seattle Software Developers (Developer) Obligation:** To build and maintain the specified features, including the customer portal functionality (search, ordering, payment linking), the driver companion app (iOS), and the integration with the dispensary POS system.
+* **Both Parties Obligation:** To adhere to the terms outlined in the Statement of Work (Appendix A) and execute the Agreement as of the Effective Date."
+b8493297-1112-4f6c-b5a5-57ca3351e371,L5-summary-3,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Seattle Software Developers (Developer) Obligation:** To develop and deliver the specified features for the Pelican Delivers software, including POS integration, Google Maps API, payment processing, ID verification, reporting, driver app improvements, and a customer-facing web application, within the estimated six-month timeline.
+* **Pelican Delivers (Client) Obligation:** To pay the total contract fee of $279,000.00 according to the specified payment schedule, including a 20% deposit upfront and subsequent payments upon completion of defined milestones.
+* **Shared Obligation (Development Focus):** To adhere to the detailed specifications outlined in the Statement of Work (SOW), which includes specific technical requirements (iOS, PHP, MySQL, AWS, etc.) and the detailed functionality for the customer portal, driver app, and dispensary portal.
+* **Pelican Delivers (Client) Obligation (Dispensary Management):** To provide necessary information (owner details, licenses, etc.) to Pelican for the verification and authorization of new dispensaries to access the portal.
+* **Shared Obligation (Operational Integration):** To integrate the developed"
+ec1aed19-ee0a-495a-b9e9-2d7daa66e422,L5-summary-3,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Seattle Software Developers (Developer) Obligation:** To develop and deliver the specified features for the Pelican Delivers software, including POS integration, Google Maps API, payment processing, ID verification, reporting, driver app improvements, and a customer-facing web application, within the estimated six-month timeline.
+* **Pelican Delivers (Client) Obligation:** To pay the total contract fee of $279,000.00 according to the specified payment schedule, including a 20% deposit upfront and subsequent payments upon completion of defined milestones.
+* **Shared Obligation (Development Focus):** To adhere to the detailed specifications outlined in the Statement of Work (SOW), which includes specific technical requirements (iOS, PHP, MySQL, AWS, etc.) and the detailed functionality for the customer portal, driver app, and dispensary portal.
+* **Pelican Delivers (Client) Obligation (Dispensary Management):** To provide necessary information (owner details, licenses, etc.) to Pelican for the verification and authorization of new dispensaries to access the portal.
+* **Shared Obligation (Operational Integration):** To integrate the developed"
+a7137bf5-8a61-49a0-a808-6e1b0a7e56db,L5-extract-4,litert,0,"New Mountain Capital, LLC. (""Licensor""); NMF Senior Loan Fund I, Inc. (""Licensee"")(""party"" and collectively as the ""parties"")","New Mountain Capital, L.L.C.
+NMF Senior Loan Fund I, Inc.
+New Mountain Finance Advisers, BDC, L.L.C."
+445f7333-deb4-4aa4-b8b3-6fdd30f2cbca,L5-extract-4,litert,1,"New Mountain Capital, LLC. (""Licensor""); NMF Senior Loan Fund I, Inc. (""Licensee"")(""party"" and collectively as the ""parties"")","New Mountain Capital, L.L.C.
+NMF Senior Loan Fund I, Inc.
+New Mountain Finance Advisers, BDC, L.L.C."
+518de20d-71ca-43d1-bb14-9336d38dae63,L5-extract-4,aicore,0,"New Mountain Capital, LLC. (""Licensor""); NMF Senior Loan Fund I, Inc. (""Licensee"")(""party"" and collectively as the ""parties"")","New Mountain Capital, L.L.C.
+NMF Senior Loan Fund I, Inc.
+New Mountain Finance Advisers, BDC, L.L.C."
+feaa74ea-1b32-4bea-bf4a-110450f2b739,L5-extract-4,aicore,1,"New Mountain Capital, LLC. (""Licensor""); NMF Senior Loan Fund I, Inc. (""Licensee"")(""party"" and collectively as the ""parties"")","New Mountain Capital, L.L.C.
+NMF Senior Loan Fund I, Inc.
+New Mountain Finance Advisers, BDC, L.L.C."
+3c22dd81-21e7-405a-b445-1733e6ed6b69,L2-yesno-3,aicore,0,No,no
+61980613-da99-4fdc-ad88-400c560512c0,L2-yesno-3,aicore,1,No,no
+89ae7553-aa26-4176-af08-94c5582ef9e9,L2-yesno-3,litert,0,No,no
+12f15916-0156-4719-8026-88939fb53a07,L2-yesno-3,litert,1,No,no
+57af1ca6-5cc5-4be0-acf6-3ebd13c9c0db,L4-yesno-3,litert,0,No,no
+e5b22250-f299-484b-92f4-da7380008c47,L4-yesno-3,litert,1,No,no
+91b3d26a-815b-4194-848a-496344d936d2,L4-yesno-3,aicore,0,No,
+f25dae2a-77a8-4c90-9311-52be1c3e0532,L4-yesno-3,aicore,1,No,
+f2a219c8-731f-485d-8f7f-a97e74bb01ad,L4-extract-1,aicore,0,"Great Lakes Gas Transmission Limited Partnership (""Transporter""); ANR PIPELINE COMPANY (""Shipper"")","Great Lakes Gas Transmission Limited Partnership
+ANR PIPELINE COMPANY"
+98fc8d3b-4614-4bbe-b866-84500c3dc48b,L4-extract-1,aicore,1,"Great Lakes Gas Transmission Limited Partnership (""Transporter""); ANR PIPELINE COMPANY (""Shipper"")","Great Lakes Gas Transmission Limited Partnership
+ANR PIPELINE COMPANY"
+c87ee174-4331-4398-a5ca-9defa1935bc7,L4-extract-1,litert,0,"Great Lakes Gas Transmission Limited Partnership (""Transporter""); ANR PIPELINE COMPANY (""Shipper"")","Great Lakes Gas Transmission Limited Partnership
+ANR PIPELINE COMPANY"
+dc2bbb36-837b-4f21-9b58-ac6f8c2a1ac6,L4-extract-1,litert,1,"Great Lakes Gas Transmission Limited Partnership (""Transporter""); ANR PIPELINE COMPANY (""Shipper"")","Great Lakes Gas Transmission Limited Partnership
+ANR PIPELINE COMPANY"
+fdd1d812-cd6e-4941-b439-590869e3f33f,L2-yesno-4,litert,0,No,no
+d26da849-063a-4dbb-b9e9-30846ae23102,L2-yesno-4,litert,1,No,no
+5732d4e1-398b-4412-9873-122f7fe7af75,L2-yesno-4,aicore,0,No,no
+2346e1da-a666-4ab9-a25d-28de924a9280,L2-yesno-4,aicore,1,No,no
+c21254a3-c691-48f6-b734-176d1fae74cd,L2-extract-1,aicore,0,Watchit Media; Oceanic Time Warner Cable,"Oceanic Time Warner Cable
+Watchit Media"
+75f2f3d2-598f-4ef7-8e68-880dda4f68b5,L2-extract-1,aicore,1,Watchit Media; Oceanic Time Warner Cable,"Oceanic Time Warner Cable
+Watchit Media"
+814d0789-6772-4b85-bd58-fb2d301e5104,L2-extract-1,litert,0,Watchit Media; Oceanic Time Warner Cable,"Oceanic Time Warner Cable
+Watchit Media"
+6963dce5-1f0f-4704-8da7-f26b3ace6be9,L2-extract-1,litert,1,Watchit Media; Oceanic Time Warner Cable,"Oceanic Time Warner Cable
+Watchit Media"
+a3501f31-08a3-4cdf-bdd9-afe25bf2aa58,L5-summary-4,litert,0,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Amendment of Existing Agreement:** The Parties agree to amend the existing Global Maintenance Agreement (GMA) to update invoicing procedures and price adjustment conditions.
+* **Confidentiality:** Both parties must strictly maintain the confidentiality of shared information, using it only for the purpose of this Amendment and restricting disclosure to those who have a legitimate need to know.
+* **Intellectual Property Ownership:** The Repairer (ATR) and its affiliates retain exclusive ownership of intellectual property related to the Services, such as designs, manuals, and job cards.
+* **Price Adjustment Mechanism:** The Parties agree to modify how prices are adjusted based on ""Standard Operations"" parameters during invoicing reconciliation.
+* **Dispute Resolution:** Any disputes arising from this Amendment will be subject to binding arbitration under the rules of the International Chamber of Commerce (ICC) in New York, U.S.A."
+f2222d87-3192-4c47-bdda-4349385162cb,L5-summary-4,litert,1,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Amendment of Existing Agreement:** The Parties agree to amend the existing Global Maintenance Agreement (GMA) to update invoicing procedures and price adjustment conditions.
+* **Confidentiality:** Both parties must strictly maintain the confidentiality of shared information, using it only for the purpose of this Amendment and restricting disclosure to those who have a legitimate need to know.
+* **Intellectual Property Ownership:** The Repairer (ATR) and its affiliates retain exclusive ownership of intellectual property related to the Services, such as designs, manuals, and job cards.
+* **Price Adjustment Mechanism:** The Parties agree to modify how prices are adjusted based on ""Standard Operations"" parameters during invoicing reconciliation.
+* **Dispute Resolution:** Any disputes arising from this Amendment will be subject to binding arbitration under the rules of the International Chamber of Commerce (ICC) in New York, U.S.A."
+9a49038e-3f14-4223-bcb8-63a7de9cb8f7,L5-summary-4,aicore,0,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Amendment of Maintenance Agreement:** The Parties agree to amend the existing Global Maintenance Agreement (GMA) to update invoicing requirements and modify specific clauses regarding pricing and technical conditions.
+* **Confidentiality:** Both parties must strictly maintain the confidentiality of shared information, using it only for the purpose of this Amendment and restricting disclosure to necessary employees or third parties with prior written approval.
+* **Intellectual Property Ownership:** The Repairer (ATR) and its affiliates retain exclusive ownership of intellectual property related to the Services, such as designs, job cards, and manuals.
+* **Governing Law and Dispute Resolution:** The agreement is governed by the laws of the State of New York, U.S.A., and any disputes arising from the Amendment must be settled exclusively through arbitration under the rules of the International Chamber of Commerce (ICC) in New York.
+* **Agreement to Adhere to Terms:** Both Parties must adhere to the terms and conditions set forth in this Amendment, which supersedes previous understandings, and any inconsistency between the GMA and this Amendment will be resolved in favor of this Amendment."
+e3735ffc-f923-424f-b4a4-0130d87a0985,L5-summary-4,aicore,1,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Amendment of Maintenance Agreement:** The Parties agree to amend the existing Global Maintenance Agreement (GMA) to update invoicing requirements and modify specific clauses regarding pricing and technical conditions.
+* **Confidentiality:** Both parties must strictly maintain the confidentiality of shared information, using it only for the purpose of this Amendment and restricting disclosure to necessary employees or third parties with prior written approval.
+* **Intellectual Property Ownership:** The Repairer (ATR) and its affiliates retain exclusive ownership of intellectual property related to the Services, such as designs, job cards, and manuals.
+* **Governing Law and Dispute Resolution:** The agreement is governed by the laws of the State of New York, U.S.A., and any disputes arising from the Amendment must be settled exclusively through arbitration under the rules of the International Chamber of Commerce (ICC) in New York.
+* **Agreement to Adhere to Terms:** Both Parties must adhere to the terms and conditions set forth in this Amendment, which supersedes previous understandings, and any inconsistency between the GMA and this Amendment will be resolved in favor of this Amendment."
+8795cd81-8c9e-43f1-9ce7-eef8dfcb726b,L5-yesno-3,aicore,0,Yes,no
+08df3e54-26b6-451c-8a14-3b7f56f41ff8,L5-yesno-3,aicore,1,Yes,no
+43a22434-593d-4b5b-9341-d7b781c46702,L5-yesno-3,litert,0,Yes,no
+dba5c692-cdb9-452d-9c8c-897d73d68be5,L5-yesno-3,litert,1,Yes,no
+2523d442-b91d-4230-8c52-053a28fdf697,L4-extract-2,litert,0,"ZTO Express Co., Ltd. (""Party A""); Tonglu Tongze Logistics Ltd. (""Party B"")","ZTO Express Co., Ltd.
+Tonglu Tongze Logistics Ltd."
+e6aa4177-2665-4a12-b3d5-2e2187e55c7e,L4-extract-2,litert,1,"ZTO Express Co., Ltd. (""Party A""); Tonglu Tongze Logistics Ltd. (""Party B"")","ZTO Express Co., Ltd.
+Tonglu Tongze Logistics Ltd."
+cfdcbe40-7369-4835-81b0-6154df6e94f1,L4-extract-2,aicore,0,"ZTO Express Co., Ltd. (""Party A""); Tonglu Tongze Logistics Ltd. (""Party B"")","ZTO Express Co., Ltd.
+Tonglu Tongze Logistics Ltd."
+6aac171b-c0ab-404f-af1c-0faeaeef9893,L4-extract-2,aicore,1,"ZTO Express Co., Ltd. (""Party A""); Tonglu Tongze Logistics Ltd. (""Party B"")","ZTO Express Co., Ltd.
+Tonglu Tongze Logistics Ltd."
+d6dfdbc7-23a3-42bb-877e-c84c557e8956,L3-summary-3,aicore,0,,"Here are the main obligations of the parties in this contract amendment, summarized in five bullet points:
+
+* **Fox's Obligation (Licensor):** To grant Licensee a limited, non-exclusive right and license to distribute specific ""ICE AGE 2"" Audio and Video Wireless Products in the United States and outside of the United States.
+* **Licensee's Obligation (Licensee):** To pay Fox a royalty fee (based on a percentage of Gross Receipts) from the sale and distribution of the granted IA2 Audio and Video Wireless Products.
+* **Royalty Restriction:** The Licensee is explicitly prohibited from recouping any portion of the ""Ice Age 2 Guarantee"" through the sale and distribution of these products.
+* **Accounting Treatment:** All related VGSL and other CSP payments must be treated in the same manner as specified in the original Agreement.
+* **No Direct-to-Consumer Share:** The Licensee cannot receive any share of revenues or claims to revenues earned and collected by Fox or its designated third parties through Fox's direct-to-consumer distribution channels."
+95ac03ad-c376-4ac3-8b98-6a8440fee07e,L3-summary-3,aicore,1,,"Here are the main obligations of the parties in this contract amendment, summarized in five bullet points:
+
+* **Fox's Obligation (Licensor):** To grant Licensee a limited, non-exclusive right and license to distribute specific ""ICE AGE 2"" Audio and Video Wireless Products in the United States and outside of the United States.
+* **Licensee's Obligation (Licensee):** To pay Fox a royalty fee (based on a percentage of Gross Receipts) from the sale and distribution of the granted IA2 Audio and Video Wireless Products.
+* **Royalty Restriction:** The Licensee is explicitly prohibited from recouping any portion of the ""Ice Age 2 Guarantee"" through the sale and distribution of these products.
+* **Accounting Treatment:** All related VGSL and other CSP payments must be treated in the same manner as specified in the original Agreement.
+* **No Direct-to-Consumer Share:** The Licensee cannot receive any share of revenues or claims to revenues earned and collected by Fox or its designated third parties through Fox's direct-to-consumer distribution channels."
+30cba4fc-4383-4233-a562-b8734507263a,L3-summary-3,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Fox's Obligation (Licensor):** To grant Licensee a limited, non-exclusive right and license to distribute specific ""ICE AGE 2"" audio and video wireless products in the United States and outside of the United States.
+* **Licensee's Obligation (Licensee):** To pay Fox a royalty fee (a percentage of Gross Receipts) from the sale and distribution of the granted IA2 Audio and Video Wireless Products.
+* **Royalty Limitation:** The Licensee is explicitly prohibited from recouping any portion of the ""Ice Age 2 Guarantee"" through the sale and distribution of these products.
+* **Accounting Treatment:** All VGSL and other CSP payments related to the products must be treated in the same manner as specified in the main Agreement.
+* **Distribution Restriction:** The Licensee cannot claim any revenue earned or collected by Fox or a third party through Fox's direct-to-consumer distribution channels."
+a75c106e-3a08-4b08-a586-81a341765265,L3-summary-3,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Fox's Obligation (Licensor):** To grant Licensee a limited, non-exclusive right and license to distribute specific ""ICE AGE 2"" audio and video wireless products in the United States and outside of the United States.
+* **Licensee's Obligation (Licensee):** To pay Fox a royalty fee (a percentage of Gross Receipts) from the sale and distribution of the granted IA2 Audio and Video Wireless Products.
+* **Royalty Limitation:** The Licensee is explicitly prohibited from recouping any portion of the ""Ice Age 2 Guarantee"" through the sale and distribution of these products.
+* **Accounting Treatment:** All VGSL and other CSP payments related to the products must be treated in the same manner as specified in the main Agreement.
+* **Distribution Restriction:** The Licensee cannot claim any revenue earned or collected by Fox or a third party through Fox's direct-to-consumer distribution channels."
+3f1b1f56-1364-4e9e-aa5c-cf33ee7c4c10,L2-yesno-1,litert,0,No,no
+2da5770d-5ee9-4045-ac9d-d72ca69c4cf8,L2-yesno-1,litert,1,No,no
+98105217-6dc7-4503-980f-899ab4ccab54,L2-yesno-1,aicore,0,No,no
+1e210651-2661-4fe1-b034-97d459ba59d0,L2-yesno-1,aicore,1,No,no
+c79b47eb-5a48-46e4-90ba-48671a809eb1,L3-extract-1,aicore,0,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+BLACKSTONE HOLDINGS III GP L.P.
+BLACKSTONE HOLDINGS III GP MANAGEMENT L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+BLACKSTONE HOLDINGS I/II GP L.L.C.
+THE BLACKSTONE GROUP INC.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+a37cc1b0-f401-4044-b979-f8d77f894079,L3-extract-1,aicore,1,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+BLACKSTONE HOLDINGS III GP L.P.
+BLACKSTONE HOLDINGS III GP MANAGEMENT L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+BLACKSTONE HOLDINGS I/II GP L.L.C.
+THE BLACKSTONE GROUP INC.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+40d2a675-9673-439a-938e-97741bfffb7e,L3-extract-1,litert,0,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+Blackstone Holdings III GP L.P.
+Blackstone Holdings III GP Management L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+Blackstone Holdings I/II GP L.L.C.
+The Blackstone Group Inc.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+a1244562-b956-49cf-992f-6a7281539207,L3-extract-1,litert,1,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+Blackstone Holdings III GP L.P.
+Blackstone Holdings III GP Management L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+Blackstone Holdings I/II GP L.L.C.
+The Blackstone Group Inc.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+a3ce2313-776a-425f-8d18-76f721c13c6d,L3-summary-2,litert,0,,"Here are the main obligations of the parties in the Joint Filing Agreement, summarized in five bullet points:
+
+* **Joint Filing Responsibility:** All signatory parties agree to jointly file any and all filings required by the Securities Exchange Act of 1934 (including amendments) concerning securities of Galera Therapeutics, Inc.
+* **Timely and Accurate Filing:** Each party is responsible for the timely filing of their respective documents and ensuring the completeness and accuracy of the information provided in those filings.
+* **Information Accuracy Disclaimer:** No party is responsible for the completeness or accuracy of the information provided by other parties, unless that party has actual knowledge or a reasonable basis to believe the information is inaccurate.
+* **Agreement Duration:** The agreement remains in full force and effect until revoked by any party in writing, and only with respect to the party that is revoking the agreement.
+* **Incorporation by Reference:** The parties agree to incorporate this Agreement as an exhibit to the relevant filings."
+982c85a3-b058-4821-9eb1-3485d40a7265,L3-summary-2,litert,1,,"Here are the main obligations of the parties in the Joint Filing Agreement, summarized in five bullet points:
+
+* **Joint Filing Responsibility:** All signatory parties agree to jointly file any and all filings required by the Securities Exchange Act of 1934 (including amendments) concerning securities of Galera Therapeutics, Inc.
+* **Timely and Accurate Filing:** Each party is responsible for the timely filing of their respective documents and ensuring the completeness and accuracy of the information provided in those filings.
+* **Information Accuracy Disclaimer:** No party is responsible for the completeness or accuracy of the information provided by other parties, unless that party has actual knowledge or a reasonable basis to believe the information is inaccurate.
+* **Agreement Duration:** The agreement remains in full force and effect until revoked by any party in writing, and only with respect to the party that is revoking the agreement.
+* **Incorporation by Reference:** The parties agree to incorporate this Agreement as an exhibit to the relevant filings."
+204891a6-e15a-4067-afa6-4744476bdeb8,L3-summary-2,aicore,0,,"Here are the main obligations of the parties in the Joint Filing Agreement, summarized in five bullet points:
+
+* **Joint Filing Responsibility:** All named parties agree to jointly file any and all filings required by the Exchange Act (Section 13 or related rules) concerning securities of Galera Therapeutics, Inc.
+* **Timely and Accurate Filing:** Each party is responsible for the timely filing of their respective documents and ensuring the completeness and accuracy of the information provided in those filings.
+* **Information Accuracy Disclaimer:** No party is responsible for the completeness or accuracy of the information provided by other parties, unless that party knows or has reason to believe the information is inaccurate.
+* **Incorporation of Agreement:** The parties agree to file, furnish, and/or incorporate this Agreement as an exhibit to the required filings.
+* **Agreement Duration:** The agreement remains in full force and effect until revoked by any party in writing."
+c593cda8-6da3-4f1b-80ac-043605d90989,L3-summary-2,aicore,1,,"Here are the main obligations of the parties in the Joint Filing Agreement, summarized in five bullet points:
+
+* **Joint Filing Responsibility:** All named parties agree to jointly file any and all filings required by the Exchange Act (Section 13 or related rules) concerning securities of Galera Therapeutics, Inc.
+* **Timely and Accurate Filing:** Each party is responsible for the timely filing of their respective documents and ensuring the completeness and accuracy of the information provided in those filings.
+* **Information Accuracy Disclaimer:** No party is responsible for the completeness or accuracy of the information provided by other parties, unless that party knows or has reason to believe the information is inaccurate.
+* **Incorporation of Agreement:** The parties agree to file, furnish, and/or incorporate this Agreement as an exhibit to the required filings.
+* **Agreement Duration:** The agreement remains in full force and effect until revoked by any party in writing."
+f554dc26-4593-446c-88ab-d59a18d9da68,L2-yesno-2,aicore,0,No,no
+53ac2ac8-da10-4253-938c-be45e9517241,L2-yesno-2,aicore,1,No,no
+75c7e356-698a-4002-af39-8e9080148430,L2-yesno-2,litert,0,No,no
+d298b03b-03a3-4fb3-a1b4-257390dbce3c,L2-yesno-2,litert,1,No,no
+8047dceb-6ba4-4367-837b-7dcfa80ea742,L3-yesno-1,litert,0,No,no
+563bd77f-1e47-4b44-8ac9-f4ad65645fc9,L3-yesno-1,litert,1,No,no
+4bb28611-b9c2-4dca-bc77-cbeb11970963,L3-yesno-1,aicore,0,No,no
+7ac55320-9a07-4285-945c-f094c0ace25a,L3-yesno-1,aicore,1,No,no
+8e4651b4-1061-464f-9fa2-8ce020465fd7,L4-yesno-2,aicore,0,No,no
+21be8338-eee7-4bd3-b4c4-6f3d0c6be258,L4-yesno-2,aicore,1,No,no
+61ba0f70-129a-48c9-bc70-c2e224f9adc5,L4-yesno-2,litert,0,No,no
+0544d761-4e5c-4476-b78f-d2bdd64be0cd,L4-yesno-2,litert,1,No,no
+179c1fdd-3029-4741-994e-33aafcadfa14,L4-summary-1,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Company (Boyd) Obligation:** Must produce no less than forty (40) original episodes of the ""Honey Hole"" Show per year.
+* **Sponsor (Cano) Obligation (Lead Sponsorship):** Must provide specific promotional elements for every episode, including a 30-second lead-in, a 30-second trailer, and two 30-second commercials.
+* **Sponsor (Cano) Obligation (Branding):** Must ensure the Cano logo and slogan appear on the primary boat and vehicle used in each episode, while allowing other sponsors' logos to appear.
+* **Company (Boyd) Obligation (Guest Features):** Must feature at least two persons designated by Cano as guests on no less than six (6) separate episodes per year.
+* **Payment Obligation:** The Company is obligated to pay the Sponsor a total of $150,000.00 in installments over the term of the agreement."
+f8a4a1ac-b710-4c23-9201-c72ccaf7bd3b,L4-summary-1,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Company (Boyd) Obligation:** Must produce no less than forty (40) original episodes of the ""Honey Hole"" Show per year.
+* **Sponsor (Cano) Obligation (Lead Sponsorship):** Must provide specific promotional elements for every episode, including a 30-second lead-in, a 30-second trailer, and two 30-second commercials.
+* **Sponsor (Cano) Obligation (Branding):** Must ensure the Cano logo and slogan appear on the primary boat and vehicle used in each episode, while allowing other sponsors' logos to appear.
+* **Company (Boyd) Obligation (Guest Features):** Must feature at least two persons designated by Cano as guests on no less than six (6) separate episodes per year.
+* **Payment Obligation:** The Company is obligated to pay the Sponsor a total of $150,000.00 in installments over the term of the agreement."
+220ed896-371f-400b-b945-8da58c2f865d,L4-summary-1,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Production Commitment:** R. C. Boyd Enterprises, LLC (Company) must produce no less than forty (40) original episodes of the ""Honey Hole"" Show per year.
+* **Lead Sponsorship Requirements:** The Company must ensure Cano Petroleum, Inc. is the lead sponsor by providing specific promotional placements (lead-in, trailer, and commercials) in every episode.
+* **Branding and Visibility:** The Company must allow Cano to use its logo and slogan on the primary boat and vehicle in each episode, and feature designated Cano guests on at least six separate episodes annually.
+* **Financial Obligation:** The Company is obligated to pay Cano Petroleum, Inc. a total of $150,000.00, paid in four installments throughout 2008.
+* **Compliance and Governance:** Both parties must adhere to the terms of the agreement, be subject to applicable laws, and the contract is governed by the laws of the State of Texas."
+b14a5464-1edf-48a7-b153-5214e8d0a14a,L4-summary-1,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Production Commitment:** R. C. Boyd Enterprises, LLC (Company) must produce no less than forty (40) original episodes of the ""Honey Hole"" Show per year.
+* **Lead Sponsorship Requirements:** The Company must ensure Cano Petroleum, Inc. is the lead sponsor by providing specific promotional placements (lead-in, trailer, and commercials) in every episode.
+* **Branding and Visibility:** The Company must allow Cano to use its logo and slogan on the primary boat and vehicle in each episode, and feature designated Cano guests on at least six separate episodes annually.
+* **Financial Obligation:** The Company is obligated to pay Cano Petroleum, Inc. a total of $150,000.00, paid in four installments throughout 2008.
+* **Compliance and Governance:** Both parties must adhere to the terms of the agreement, be subject to applicable laws, and the contract is governed by the laws of the State of Texas."
+970957c8-542c-497a-9165-79f2a4d95089,L1-yesno-4,aicore,0,No,no
+db9f0230-7cc6-4f42-820f-96b4f8d9ccb0,L1-yesno-4,aicore,1,No,no
+9daf4b35-87c1-437d-b93f-c9201a2068d3,L1-yesno-4,litert,0,No,no
+c1a611b3-4817-4d6d-b82b-ed8f5fe006e0,L1-yesno-4,litert,1,No,no
+43dfc4a5-a0e0-4926-88c5-a17a227fe96c,L1-summary-2,litert,0,,"Here is a summary of the main obligations of the parties in this agreement:
+
+* **Joint Filing Responsibility:** The parties (Merck Serono SA and Merck KGaA) are jointly responsible for the filing of certain reports or information.
+* **Designated Filer Role:** Ares Trading SA is designated as the Filer for the Issuer and CUSIP (Intrexon Corporation).
+* **Designated Reporting Persons:** Specific individuals from both Merck entities are designated as the Additional Reporting Persons.
+* **Designated Filer Representation:** Ares Trading SA is authorized to act as the designated Filer.
+* **Defined Roles and Responsibilities:** Specific roles (CFO, Finance Manager, Treasury Director, Head of Treasury, Head of Capital Markets) are assigned to the signatories representing each Merck entity."
+7168b474-d653-4400-bdff-f988a9f96218,L1-summary-2,litert,1,,"Here is a summary of the main obligations of the parties in this agreement:
+
+* **Joint Filing Responsibility:** The parties (Merck Serono SA and Merck KGaA) are jointly responsible for the filing of certain reports or information.
+* **Designated Filer Role:** Ares Trading SA is designated as the Filer for the Issuer and CUSIP (Intrexon Corporation).
+* **Designated Reporting Persons:** Specific individuals from both Merck entities are designated as the Additional Reporting Persons.
+* **Designated Filer Representation:** Ares Trading SA is authorized to act as the designated Filer.
+* **Defined Roles and Responsibilities:** Specific roles (CFO, Finance Manager, Treasury Director, Head of Treasury, Head of Capital Markets) are assigned to the signatories representing each Merck entity."
+186d8e63-f138-42b8-b1bc-16e5ae733eab,L1-summary-2,aicore,0,,"Here is a summary of the main obligations based on the provided text:
+
+* **Joint Filing Responsibility:** Merck Serono SA and Merck KGaA agree to jointly file information related to the designated issuer (ARES TRADING SA).
+* **Designated Filer Role:** ARES TRADING SA is designated as the primary filer for the relevant reporting requirements.
+* **Designated Reporting Persons:** Specific individuals from both Merck entities are designated as Reporting Persons for the joint filing.
+* **Designated Roles:** Specific roles (CFO, Finance Manager, Treasury Director, Head of Treasury, Head of Capital Markets) are assigned to the respective parties involved in the agreement.
+* **Agreement Execution:** The agreement is formally executed by authorized representatives from both Merck Serono SA and Merck KGaA."
+08610c60-a3ac-41db-8913-87d7d02133c4,L1-summary-2,aicore,1,,"Here is a summary of the main obligations based on the provided text:
+
+* **Joint Filing Responsibility:** Merck Serono SA and Merck KGaA agree to jointly file information related to the designated issuer (ARES TRADING SA).
+* **Designated Filer Role:** ARES TRADING SA is designated as the primary filer for the relevant reporting requirements.
+* **Designated Reporting Persons:** Specific individuals from both Merck entities are designated as Reporting Persons for the joint filing.
+* **Designated Roles:** Specific roles (CFO, Finance Manager, Treasury Director, Head of Treasury, Head of Capital Markets) are assigned to the respective parties involved in the agreement.
+* **Agreement Execution:** The agreement is formally executed by authorized representatives from both Merck Serono SA and Merck KGaA."
+ace78d92-4c2c-41f4-a5d3-df8161d21576,L2-extract-2,aicore,0,AstroNutrition.com; deep systems,"AstroNutrition.com
+deep systems"
+0ba98ac2-a792-484d-a73b-8f91b72438b1,L2-extract-2,aicore,1,AstroNutrition.com; deep systems,"AstroNutrition.com
+deep systems"
+b7d5a960-06ad-4493-ad1d-61bc808171b3,L2-extract-2,litert,0,AstroNutrition.com; deep systems,"AstroNutrition.com
+deep systems"
+17800498-e8f6-4c18-b38c-f8596c2626fb,L2-extract-2,litert,1,AstroNutrition.com; deep systems,"AstroNutrition.com
+deep systems"
+53a73644-0a4f-4d46-b59a-57c6d0ad1a8f,L5-summary-1,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Payment:** The Sponsor must pay the Jacksonville Jaguars (Club) an Annual Fee and an Annual Trade Value (for food/beverages) for each Contract Year, with specific payment schedules and provisions for playoff game payments.
+* **Sponsorship Use:** The Sponsor must use the granted rights (including team marks and official designations) *solely* in connection with the promotion of their business (Dick's Wings and Grill) within the agreed-upon territory and during the Term.
+* **Performance & Cooperation:** The Sponsor is obligated to provide necessary food/beverage products to the Stadium, coordinate menu/quantity details with a designated liaison, and cooperate with the Concessionaire regarding logistics and management of their food products.
+* **Compliance with Terms:** The Sponsor must adhere to the general Terms and Conditions and comply with any specific terms set forth in Exhibit A (Sponsorship Benefits).
+* **Responsibility for Costs/Recalls:** The Sponsor is responsible for costs related to branded concession stands, managing its staff operating the stands, and bearing all costs associated with any product recalls provided to the Stadium."
+fc001106-9aaf-455c-bb60-9eb6e9fd986b,L5-summary-1,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Payment:** The Sponsor must pay the Jacksonville Jaguars (Club) an Annual Fee and an Annual Trade Value (for food/beverages) for each Contract Year, with specific payment schedules and provisions for playoff game payments.
+* **Sponsorship Use:** The Sponsor must use the granted rights (including team marks and official designations) *solely* in connection with the promotion of their business (Dick's Wings and Grill) within the agreed-upon territory and during the Term.
+* **Performance & Cooperation:** The Sponsor is obligated to provide necessary food/beverage products to the Stadium, coordinate menu/quantity details with a designated liaison, and cooperate with the Concessionaire regarding logistics and management of their food products.
+* **Compliance with Terms:** The Sponsor must adhere to the general Terms and Conditions and comply with any specific terms set forth in Exhibit A (Sponsorship Benefits).
+* **Responsibility for Costs/Recalls:** The Sponsor is responsible for costs related to branded concession stands, managing its staff operating the stands, and bearing all costs associated with any product recalls provided to the Stadium."
+e16ed837-af3a-404a-9c1d-c8d21758ebe6,L5-summary-1,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Payment:** The Sponsor must pay the Jacksonville Jaguars (Club) an agreed-upon Annual Fee for each contract year, in six monthly installments, and also provide a specified ""Annual Trade Value"" of food, beverage, and serving products to the Club.
+* **Sponsorship Use:** The Sponsor must use the granted rights (including Team Marks and ""Official Designations"") *solely* in connection with the advertisement and promotion of their business (Dick's Wings and Grill) within the agreed-upon territory and during the Term.
+* **Compliance with Terms:** The Sponsor must comply with all the terms and conditions set forth in the main Agreement and the referenced ""Terms and Conditions"" (Exhibit B).
+* **Logistical Cooperation (Concessions):** The Sponsor must cooperate with the Stadium Concessionaire regarding the logistics, management, storage, and staffing of their food products at the Stadium.
+* **Playoff Payments:** If the Team plays in a Playoff Game, the Sponsor must pay an additional, pro-rated amount based on the Annual Fee."
+d54e2388-e530-4a29-af06-e1ff5d59e5d5,L5-summary-1,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Sponsor Payment:** The Sponsor must pay the Jacksonville Jaguars (Club) an agreed-upon Annual Fee for each contract year, in six monthly installments, and also provide a specified ""Annual Trade Value"" of food, beverage, and serving products to the Club.
+* **Sponsorship Use:** The Sponsor must use the granted rights (including Team Marks and ""Official Designations"") *solely* in connection with the advertisement and promotion of their business (Dick's Wings and Grill) within the agreed-upon territory and during the Term.
+* **Compliance with Terms:** The Sponsor must comply with all the terms and conditions set forth in the main Agreement and the referenced ""Terms and Conditions"" (Exhibit B).
+* **Logistical Cooperation (Concessions):** The Sponsor must cooperate with the Stadium Concessionaire regarding the logistics, management, storage, and staffing of their food products at the Stadium.
+* **Playoff Payments:** If the Team plays in a Playoff Game, the Sponsor must pay an additional, pro-rated amount based on the Annual Fee."
+120d6bd4-f5ce-447b-92d5-839ab6ff1951,L2-extract-4,aicore,0,"KIOSK CONCEPTS, INC.; THE GRILLED CHEESE TRUCK, INC.","SOUPMAN, INC., ATTEST KIOSK CONCEPTS, INC., MASTER FRANCHISEE: THE GRILLED CHEESE TRUCK, INC."
+00e5c9f6-3f06-47d6-8aee-98315796a60c,L2-extract-4,aicore,1,"KIOSK CONCEPTS, INC.; THE GRILLED CHEESE TRUCK, INC.","SOUPMAN, INC., ATTEST KIOSK CONCEPTS, INC., MASTER FRANCHISEE: THE GRILLED CHEESE TRUCK, INC."
+bad00ac6-facc-4763-b07e-aa754fcdeacd,L2-extract-4,litert,0,"KIOSK CONCEPTS, INC.; THE GRILLED CHEESE TRUCK, INC.","SOUPMAN, INC., ATTEST KIOSK CONCEPTS, INC., MASTER FRANCHISEE: THE GRILLED CHEESE TRUCK, INC."
+2ac5a90d-a62a-4ce3-90f2-04fd5250716d,L2-extract-4,litert,1,"KIOSK CONCEPTS, INC.; THE GRILLED CHEESE TRUCK, INC.","SOUPMAN, INC., ATTEST KIOSK CONCEPTS, INC., MASTER FRANCHISEE: THE GRILLED CHEESE TRUCK, INC."
+d14d4b8a-d1c9-48da-80b0-b3ec72012902,L3-extract-2,litert,0,"FEDERATED INVESTMENT MANAGEMENT COMPANY (""Adviser""); FEDERATED ADVISORY SERVICES COMPANY (""FASC"")","FEDERATED INVESTMENT MANAGEMENT COMPANY
+FEDERATED ADVISORY SERVICES COMPANY"
+cac71ed9-c205-44d1-baed-5be203402d22,L3-extract-2,litert,1,"FEDERATED INVESTMENT MANAGEMENT COMPANY (""Adviser""); FEDERATED ADVISORY SERVICES COMPANY (""FASC"")","FEDERATED INVESTMENT MANAGEMENT COMPANY
+FEDERATED ADVISORY SERVICES COMPANY"
+8368bd9e-8114-445d-a87c-96e918d43fa9,L3-extract-2,aicore,0,"FEDERATED INVESTMENT MANAGEMENT COMPANY (""Adviser""); FEDERATED ADVISORY SERVICES COMPANY (""FASC"")","FEDERATED INVESTMENT MANAGEMENT COMPANY
+FEDERATED ADVISORY SERVICES COMPANY"
+58812c3c-fbaf-4fa8-8552-7f3611de801f,L3-extract-2,aicore,1,"FEDERATED INVESTMENT MANAGEMENT COMPANY (""Adviser""); FEDERATED ADVISORY SERVICES COMPANY (""FASC"")","FEDERATED INVESTMENT MANAGEMENT COMPANY
+FEDERATED ADVISORY SERVICES COMPANY"
+2c7e28a4-3736-45ef-a978-c5fd362b6729,L5-yesno-2,aicore,0,Yes,no
+93ee314d-a9a8-416c-b541-9357c912e889,L5-yesno-2,aicore,1,Yes,no
+d230a7cc-ca78-4164-b1ce-e2f8a70ba2e9,L5-yesno-2,litert,0,Yes,no
+8fc705b1-1f26-4f71-8ded-bf4d9fcf03fc,L5-yesno-2,litert,1,Yes,no
+4ceb23fb-abf7-4104-8317-a8e96474a8e9,L2-summary-4,litert,0,,"Here are the main obligations of the parties in this Sub-Reseller Agreement:
+
+* **Salesforce.com (SFDC) appoints the Sub-Reseller:** SFDC grants the Sub-Reseller the right to resell Services to Customers.
+* **Sub-Reseller must adhere to the main Agreement:** The Sub-Reseller must comply with all terms of the original Reseller Agreement as if they were an original party.
+* **Reseller's responsibility for Sub-Reseller:** The Reseller is responsible for ensuring the Sub-Reseller complies with the main Agreement; any breach by the Sub-Reseller is deemed a breach by the Reseller.
+* **Sub-Reseller's limited resale scope:** The Sub-Reseller is only permitted to resell the Services to Customers.
+* **Agreement as the complete understanding:** The terms of this Sub-Reseller Agreement constitute the entire agreement between the Parties regarding this subject matter."
+e49e864c-73f7-496b-bfb3-c46c909f8fda,L2-summary-4,litert,1,,"Here are the main obligations of the parties in this Sub-Reseller Agreement:
+
+* **Salesforce.com (SFDC) appoints the Sub-Reseller:** SFDC grants the Sub-Reseller the right to resell Services to Customers.
+* **Sub-Reseller must adhere to the main Agreement:** The Sub-Reseller must comply with all terms of the original Reseller Agreement as if they were an original party.
+* **Reseller's responsibility for Sub-Reseller:** The Reseller is responsible for ensuring the Sub-Reseller complies with the main Agreement; any breach by the Sub-Reseller is deemed a breach by the Reseller.
+* **Sub-Reseller's limited resale scope:** The Sub-Reseller is only permitted to resell the Services to Customers.
+* **Agreement as the complete understanding:** The terms of this Sub-Reseller Agreement constitute the entire agreement between the Parties regarding this subject matter."
+ad47434a-a2fd-4cff-b975-7c58e9e61601,L2-summary-4,aicore,0,,"Here are the main obligations of the parties in the Sub-Reseller Agreement:
+
+* **Salesforce.com (SFDC) appoints the Sub-Reseller:** SFDC grants the Sub-Reseller the right to resell Services to Customers.
+* **Sub-Reseller must adhere to the main Agreement:** The Sub-Reseller must comply with all terms of the original Reseller Agreement as if they were an original party.
+* **Reseller's responsibility for Sub-Reseller:** The Reseller is responsible for ensuring the Sub-Reseller complies with the main Agreement; any breach by the Sub-Reseller is deemed a breach by the Reseller.
+* **Agreement remains in full force:** The core terms of the original Agreement continue to be in full effect, modified by this Sub-Reseller Agreement.
+* **Agreement constitutes the entire understanding:** This document is the complete agreement between the Parties regarding the subject matter of the Sub-Reseller Agreement."
+d714a35e-a89f-436a-8cad-46caafedad78,L2-summary-4,aicore,1,,"Here are the main obligations of the parties in the Sub-Reseller Agreement:
+
+* **Salesforce.com (SFDC) appoints the Sub-Reseller:** SFDC grants the Sub-Reseller the right to resell Services to Customers.
+* **Sub-Reseller must adhere to the main Agreement:** The Sub-Reseller must comply with all terms of the original Reseller Agreement as if they were an original party.
+* **Reseller's responsibility for Sub-Reseller:** The Reseller is responsible for ensuring the Sub-Reseller complies with the main Agreement; any breach by the Sub-Reseller is deemed a breach by the Reseller.
+* **Agreement remains in full force:** The core terms of the original Agreement continue to be in full effect, modified by this Sub-Reseller Agreement.
+* **Agreement constitutes the entire understanding:** This document is the complete agreement between the Parties regarding the subject matter of the Sub-Reseller Agreement."
+da0576ec-47ea-48ff-a4de-e92a42ba9748,L1-extract-1,aicore,0,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+718d6c7e-e5ad-4f3d-b7ae-82f51676b123,L1-extract-1,aicore,1,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+df68c8a2-881d-4ee2-9758-327a383e492d,L1-extract-1,litert,0,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+f673552d-1492-4539-b1e0-cf24dea40076,L1-extract-1,litert,1,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+b0d3d899-791b-463c-a559-db091d191496,L1-extract-2,litert,0,"Bank of America Corporatino, Banc of America Preferred Funding Corporation","BANK OF AMERICA CORPORATION
+BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+e46c5ef4-3d37-4a9d-a4fd-64cf7f5b3720,L1-extract-2,litert,1,"Bank of America Corporatino, Banc of America Preferred Funding Corporation","BANK OF AMERICA CORPORATION
+BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+cd2b9c86-06a9-4f2f-9567-ee80b71b1c5f,L1-extract-2,aicore,0,"Bank of America Corporatino, Banc of America Preferred Funding Corporation","BANK OF AMERICA CORPORATION
+BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+b496bd34-4cf9-4be4-be99-a0b5817f357d,L1-extract-2,aicore,1,"Bank of America Corporatino, Banc of America Preferred Funding Corporation","BANK OF AMERICA CORPORATION
+BANC OF AMERICA PREFERRED FUNDING CORPORATION"
+59803523-ff5c-460e-a880-37cf884ef8b5,L1-yesno-1,aicore,0,No,no
+e7f37d54-7571-4417-be50-c9e7bb4ec70d,L1-yesno-1,aicore,1,No,no
+c9e33281-1494-46ef-a179-deaa5da723c5,L1-yesno-1,litert,0,No,no
+bd8d844d-28ce-4ae8-854b-e8bfbb47c80f,L1-yesno-1,litert,1,No,no
+af98a763-2eba-4180-bc9b-05f694a68618,L2-summary-2,litert,0,,"Here are the main obligations of the parties in the contract amendment, summarized in five bullet points:
+
+* **Premier's Minimum Annual Order Volume (MAOV):** Premier is required to purchase a specified Minimum Annual Order Volume (MAOV) of units for the twelve-month period starting July 1, 2018, through June 30, 2019.
+* **Future Purchase Requirements:** Premier will be required to purchase a specified quantity for subsequent twelve-month Contract Periods, contingent upon commercial aseptic production at Heritage's facility and Premier's approval of that facility by January 1, 2019.
+* **Facility Approval Requirement:** Premier must approve Heritage's facility for commercial aseptic production by January 1, 2019, to qualify for future purchase requirements.
+* **Retention of Other Terms:** All other terms, conditions, and covenants of the original Manufacturing Agreement remain in full force and effect.
+* **Agreement Amendment:** The Parties formally agree to replace Section 2(c) of the original Manufacturing Agreement with the new terms regarding order volumes and production requirements."
+d7325f97-6e87-45ac-bdd8-085301a548b9,L2-summary-2,litert,1,,"Here are the main obligations of the parties in the contract amendment, summarized in five bullet points:
+
+* **Premier's Minimum Annual Order Volume (MAOV):** Premier is required to purchase a specified Minimum Annual Order Volume (MAOV) of units for the twelve-month period starting July 1, 2018, through June 30, 2019.
+* **Future Purchase Requirements:** Premier will be required to purchase a specified quantity for subsequent twelve-month Contract Periods, contingent upon commercial aseptic production at Heritage's facility and Premier's approval of that facility by January 1, 2019.
+* **Facility Approval Requirement:** Premier must approve Heritage's facility for commercial aseptic production by January 1, 2019, to qualify for future purchase requirements.
+* **Retention of Other Terms:** All other terms, conditions, and covenants of the original Manufacturing Agreement remain in full force and effect.
+* **Agreement Amendment:** The Parties formally agree to replace Section 2(c) of the original Manufacturing Agreement with the new terms regarding order volumes and production requirements."
+8f90b7e9-40ac-4949-94b7-ea046578901f,L2-summary-2,aicore,0,,"Here are the main obligations of the parties in the contract amendment, summarized in five bullet points:
+
+* **Premier's Minimum Annual Order Volume (MAOV):** Premier is required to purchase a specified minimum annual order volume of units for the period commencing July 1, 2018, through June 30, 2019.
+* **Future MAOV Contingency:** For subsequent twelve-month periods starting July 1, 2019, Premier's MAOV is contingent upon commercial aseptic production at Heritage's facility and Premier's approval of that facility by January 1, 2019.
+* **Specific Contract Periods:** Premier will be required to purchase a specific volume for the six-month period commencing July 1, 2022, through December 31, 2022.
+* **Retention of Other Terms:** All other terms, conditions, and covenants of the original Manufacturing Agreement remain in full force and effect.
+* **Agreement Basis:** The amendment modifies the original Manufacturing Agreement between Stremick's Heritage Foods, LLC (""Heritage"") and Premier Nutrition Corporation (""Premier"")."
+4b9ac07b-87d1-4cd2-ae86-e0f8274962bb,L2-summary-2,aicore,1,,"Here are the main obligations of the parties in the contract amendment, summarized in five bullet points:
+
+* **Premier's Minimum Annual Order Volume (MAOV):** Premier is required to purchase a specified minimum annual order volume of units for the period commencing July 1, 2018, through June 30, 2019.
+* **Future MAOV Contingency:** For subsequent twelve-month periods starting July 1, 2019, Premier's MAOV is contingent upon commercial aseptic production at Heritage's facility and Premier's approval of that facility by January 1, 2019.
+* **Specific Contract Periods:** Premier will be required to purchase a specific volume for the six-month period commencing July 1, 2022, through December 31, 2022.
+* **Retention of Other Terms:** All other terms, conditions, and covenants of the original Manufacturing Agreement remain in full force and effect.
+* **Agreement Basis:** The amendment modifies the original Manufacturing Agreement between Stremick's Heritage Foods, LLC (""Heritage"") and Premier Nutrition Corporation (""Premier"")."
+70deb1bc-cb45-41b7-9d77-e5bceb842b1a,L3-yesno-4,aicore,0,No,no
+94b75591-37a5-4253-91ef-99c5d9e4ac16,L3-yesno-4,aicore,1,No,no
+d357093b-bf2b-456a-9da6-13fc5247cebf,L3-yesno-4,litert,0,No,no
+374aa562-5a15-4283-bf75-e7b393b1f0af,L3-yesno-4,litert,1,No,no
+36cd2ffb-367d-471a-ae2a-c1e3f0237563,L4-extract-3,litert,0,"COMWARE TECHNICAL SERVICES (""COMWARE""); INTERNATIONAL TEST SYSTEMS, INC. (""ITS"")","COMWARE
+INTERNATIONAL TEST SYSTEMS, INC."
+9fe70dbe-d6f5-4255-8e84-4f0039495415,L4-extract-3,litert,1,"COMWARE TECHNICAL SERVICES (""COMWARE""); INTERNATIONAL TEST SYSTEMS, INC. (""ITS"")","COMWARE
+INTERNATIONAL TEST SYSTEMS, INC."
+97f83e57-d422-4e80-b082-c1ca627e17e4,L4-extract-3,aicore,0,"COMWARE TECHNICAL SERVICES (""COMWARE""); INTERNATIONAL TEST SYSTEMS, INC. (""ITS"")","COMWARE
+INTERNATIONAL TEST SYSTEMS, INC."
+b536e702-bccb-41b8-94be-a7bf27257b59,L4-extract-3,aicore,1,"COMWARE TECHNICAL SERVICES (""COMWARE""); INTERNATIONAL TEST SYSTEMS, INC. (""ITS"")","COMWARE
+INTERNATIONAL TEST SYSTEMS, INC."
+424ae135-94ef-48f3-af8e-bfedfae3276e,L2-extract-3,aicore,0,"United National Bancorp (""UNBJ""); United National Bank; BISYS Group, Inc. (""BISYS"")","United National Bancorp
+BISYS Group, Inc."
+f6eca334-6d88-4d85-b7de-f39845e4dcf1,L2-extract-3,aicore,1,"United National Bancorp (""UNBJ""); United National Bank; BISYS Group, Inc. (""BISYS"")","United National Bancorp
+BISYS Group, Inc."
+d3a53ed8-2ac0-4e76-8ad2-1c07f78a1251,L2-extract-3,litert,0,"United National Bancorp (""UNBJ""); United National Bank; BISYS Group, Inc. (""BISYS"")","United National Bancorp
+BISYS Group, Inc."
+9e9336dc-3bb0-49c6-b06b-34b4466f32bd,L2-extract-3,litert,1,"United National Bancorp (""UNBJ""); United National Bank; BISYS Group, Inc. (""BISYS"")","United National Bancorp
+BISYS Group, Inc."
+edbfe2ea-0d28-44fd-a31e-5cbcd0805557,L1-extract-3,litert,0,UBS ONCOLOGY IMPACT FUND L.P.; ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.; MPM ONCOLOGY IMPACT MANAGEMENT LP; MPM ONCOLOGY IMPACT MANAGEMENT GP LLC,"UBS ONCOLOGY IMPACT FUND L.P.
+ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.
+MPM Oncology Impact Management LP
+MPM Oncology Impact Management GP LLC"
+70381e4f-643e-4e9f-b493-57db74111c3f,L1-extract-3,litert,1,UBS ONCOLOGY IMPACT FUND L.P.; ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.; MPM ONCOLOGY IMPACT MANAGEMENT LP; MPM ONCOLOGY IMPACT MANAGEMENT GP LLC,"UBS ONCOLOGY IMPACT FUND L.P.
+ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.
+MPM Oncology Impact Management LP
+MPM Oncology Impact Management GP LLC"
+fecf3ec2-fc29-4e32-86a7-b747e623172b,L1-extract-3,aicore,0,UBS ONCOLOGY IMPACT FUND L.P.; ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.; MPM ONCOLOGY IMPACT MANAGEMENT LP; MPM ONCOLOGY IMPACT MANAGEMENT GP LLC,"UBS ONCOLOGY IMPACT FUND L.P.
+ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.
+MPM Oncology Impact Management LP
+MPM Oncology Impact Management GP LLC"
+8e832eaf-135d-453c-8f0c-9323a222c5e0,L1-extract-3,aicore,1,UBS ONCOLOGY IMPACT FUND L.P.; ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.; MPM ONCOLOGY IMPACT MANAGEMENT LP; MPM ONCOLOGY IMPACT MANAGEMENT GP LLC,"UBS ONCOLOGY IMPACT FUND L.P.
+ONCOLOGY IMPACT FUND (CAYMAN) MANAGEMENT L.P.
+MPM Oncology Impact Management LP
+MPM Oncology Impact Management GP LLC"
+c0df08ff-30dc-49a8-908e-b4c0ecf0d440,L3-extract-4,aicore,0,"Kiosk Concepts, Inc. (""Franchisor""); (""Master Franchisee""); (""Guarantors"")","Kiosk Concepts, Inc.
+Master Franchisee
+Guarantors"
+4fa4fde4-a1f1-4b64-8045-26f8436a2ae9,L3-extract-4,aicore,1,"Kiosk Concepts, Inc. (""Franchisor""); (""Master Franchisee""); (""Guarantors"")","Kiosk Concepts, Inc.
+Master Franchisee
+Guarantors"
+c4c8a36a-47c4-42cf-9c60-f34fcdd6dbcd,L3-extract-4,litert,0,"Kiosk Concepts, Inc. (""Franchisor""); (""Master Franchisee""); (""Guarantors"")","Kiosk Concepts, Inc.
+Master Franchisee
+Guarantors"
+685c759b-df93-4fb1-85ac-37e2028a2bee,L3-extract-4,litert,1,"Kiosk Concepts, Inc. (""Franchisor""); (""Master Franchisee""); (""Guarantors"")","Kiosk Concepts, Inc.
+Master Franchisee
+Guarantors"
+ac7044ee-cd71-48c5-abb2-240d70b76012,L4-summary-4,litert,0,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Termination of JV Agreement:** The Joint Venture Agreement (JV Agreement) will cease to have any application or effect with respect to the specific entities (VNBJ and VNBZ) upon the completion of the respective Share Purchase Agreements (VNBJ SPA and VNBZ SPA).
+* **Cessation of Party Status:** Following the later of the VNBJ Closing and the VNBZ Closing, the Veoneer Parties will cease to be a party to the JV Agreement and will have no further obligations under it.
+* **Liability for Prior Breaches:** The termination of the JV Agreement will not release any Veoneer Party or Nissin Party from liability for breaches of representations, warranties, covenants, or agreements that occurred *prior* to the Closing dates.
+* **Indemnification Obligation:** The Nissin Parties agree to ensure that VNBJ and VNBZ comply with specific indemnification requirements regarding Directors and Officers (D&O) liabilities arising before the Closing dates.
+* **Governing Law:** The Amendment and the terms of this agreement will be governed by and construed in accordance with the laws of Japan."
+354b700c-443c-4f9d-8405-a932af495a16,L4-summary-4,litert,1,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Termination of JV Agreement:** The Joint Venture Agreement (JV Agreement) will cease to have any application or effect with respect to the specific entities (VNBJ and VNBZ) upon the completion of the respective Share Purchase Agreements (VNBJ SPA and VNBZ SPA).
+* **Cessation of Party Status:** Following the later of the VNBJ Closing and the VNBZ Closing, the Veoneer Parties will cease to be a party to the JV Agreement and will have no further obligations under it.
+* **Liability for Prior Breaches:** The termination of the JV Agreement will not release any Veoneer Party or Nissin Party from liability for breaches of representations, warranties, covenants, or agreements that occurred *prior* to the Closing dates.
+* **Indemnification Obligation:** The Nissin Parties agree to ensure that VNBJ and VNBZ comply with specific indemnification requirements regarding Directors and Officers (D&O) liabilities arising before the Closing dates.
+* **Governing Law:** The Amendment and the terms of this agreement will be governed by and construed in accordance with the laws of Japan."
+951f4612-29e4-4b44-93da-b2523a033a1b,L4-summary-4,aicore,0,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Termination of JV Agreement:** The primary obligation is the termination of the Joint Venture Agreement concerning the specific entities (VNBJ and VNBZ) upon the completion of the respective Share Purchase Agreements (VNBJ SPA and VNBZ SPA).
+* **Cessation of Party Status:** Following the closings of the share purchase agreements, the Veoneer Parties must cease to be a party to the JV Agreement and have no further obligations under it.
+* **Liability for Prior Breaches:** The termination of the JV Agreement does not release any party from liability for breaches of representations, warranties, covenants, or agreements that occurred *prior* to the closing dates.
+* **Indemnification Obligation:** The Nissin Parties must ensure that VNBJ and VNBZ comply with specific indemnification requirements regarding Directors and Officers' liabilities arising before the closing dates.
+* **Governing Law:** The amendment and its terms are governed by and construed in accordance with the laws of Japan."
+856d8a11-192a-4d29-b70c-dcf29fea5f25,L4-summary-4,aicore,1,,"Here are the main obligations of the parties summarized in five bullet points:
+
+* **Termination of JV Agreement:** The primary obligation is the termination of the Joint Venture Agreement concerning the specific entities (VNBJ and VNBZ) upon the completion of the respective Share Purchase Agreements (VNBJ SPA and VNBZ SPA).
+* **Cessation of Party Status:** Following the closings of the share purchase agreements, the Veoneer Parties must cease to be a party to the JV Agreement and have no further obligations under it.
+* **Liability for Prior Breaches:** The termination of the JV Agreement does not release any party from liability for breaches of representations, warranties, covenants, or agreements that occurred *prior* to the closing dates.
+* **Indemnification Obligation:** The Nissin Parties must ensure that VNBJ and VNBZ comply with specific indemnification requirements regarding Directors and Officers' liabilities arising before the closing dates.
+* **Governing Law:** The amendment and its terms are governed by and construed in accordance with the laws of Japan."
+2c818d8e-b545-47c0-908b-5290ca67c2b1,L4-yesno-1,aicore,0,No,no
+7ab5f967-6e4e-4b31-b079-16661889cf75,L4-yesno-1,aicore,1,No,no
+087a9f1b-8e33-4859-9c74-b7220c7ab1ee,L4-yesno-1,litert,0,No,no
+0b098e3e-75ea-47e3-934e-22a3a7e9835f,L4-yesno-1,litert,1,No,no
+9ca4b597-6e0b-4cb1-88bf-be2a9a0ca8b9,L4-extract-4,litert,0,"Advantus Capital  Management, Inc. (""Investment Adviser”); Securian Financial Services, Inc. (“Underwriter”); Securian Funds Trust (“Trust”); 
+Trust’s Advantus Money Market Fund (“Fund”)","Advantus Capital Management, Inc.
+Securian Financial Services, Inc.
+Securian Funds Trust"
+d3184a88-696f-4d59-bd93-55245ebc18b1,L4-extract-4,litert,1,"Advantus Capital  Management, Inc. (""Investment Adviser”); Securian Financial Services, Inc. (“Underwriter”); Securian Funds Trust (“Trust”); 
+Trust’s Advantus Money Market Fund (“Fund”)","Advantus Capital Management, Inc.
+Securian Financial Services, Inc.
+Securian Funds Trust"
+81cd777b-7d4d-41e2-a0b9-d1d79e8b7720,L4-extract-4,aicore,0,"Advantus Capital  Management, Inc. (""Investment Adviser”); Securian Financial Services, Inc. (“Underwriter”); Securian Funds Trust (“Trust”); 
+Trust’s Advantus Money Market Fund (“Fund”)","Advantus Capital Management, Inc.
+Securian Financial Services, Inc.
+Securian Funds Trust"
+e0bb12eb-3762-4d90-9b49-d59553c60b86,L4-extract-4,aicore,1,"Advantus Capital  Management, Inc. (""Investment Adviser”); Securian Financial Services, Inc. (“Underwriter”); Securian Funds Trust (“Trust”); 
+Trust’s Advantus Money Market Fund (“Fund”)","Advantus Capital Management, Inc.
+Securian Financial Services, Inc.
+Securian Funds Trust"
+9edd31e0-5a7e-4426-bf45-833493ad8d15,L3-extract-3,aicore,0,"Tribute Pharmaceuticals Inc. (""Corporation""); [] (""Agent""); [] (""U.S. Affiliate""); U.S. registered broker-dealer affiliate of the Agent",
+0826c6e4-c6da-4d06-b726-b9613e86138e,L3-extract-3,aicore,1,"Tribute Pharmaceuticals Inc. (""Corporation""); [] (""Agent""); [] (""U.S. Affiliate""); U.S. registered broker-dealer affiliate of the Agent",
+f0142082-376d-489f-974a-5bbe31bdbea9,L3-extract-3,litert,0,"Tribute Pharmaceuticals Inc. (""Corporation""); [] (""Agent""); [] (""U.S. Affiliate""); U.S. registered broker-dealer affiliate of the Agent","Tribute Pharmaceuticals Inc.
+Agent
+U.S. Affiliate"
+62738015-550d-4199-a74e-59108d517412,L3-extract-3,litert,1,"Tribute Pharmaceuticals Inc. (""Corporation""); [] (""Agent""); [] (""U.S. Affiliate""); U.S. registered broker-dealer affiliate of the Agent","Tribute Pharmaceuticals Inc.
+Agent
+U.S. Affiliate"
+fac4697f-1460-47c3-b700-4eaf75b999e6,L5-extract-3,litert,0,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+02ad3ced-cacf-4f84-8427-6a5562bd1394,L5-extract-3,litert,1,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+a9b6c63b-3d6b-444f-9e47-8524d2eb8e5a,L5-extract-3,aicore,0,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+a86d7cbe-b2b1-4e59-a067-e2b7dab2e28a,L5-extract-3,aicore,1,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+d646fb44-c879-4fe6-853c-6e7ddf0b9cc9,L5-yesno-1,aicore,0,Yes,yes
+d136ab8b-0a23-4efa-9152-918e6e358520,L5-yesno-1,aicore,1,Yes,yes
+6b8484d2-d43e-408e-8618-e8583c0d9ead,L5-yesno-1,litert,0,Yes,yes
+de80348f-3931-419a-b106-63b74302c10b,L5-yesno-1,litert,1,Yes,yes
+7d3bef4a-a1f7-46e6-a7ad-a7b4978539a7,L5-extract-1,litert,0,"Morgan Stanley Investment Management Inc. (""Licensor""); Morgan Stanley Direct Lending Fund (""Licensee"")","Morgan Stanley Investment Management Inc.
+Morgan Stanley Direct Lending Fund"
+c43f8863-7e98-47ff-98b4-3346b54c14d6,L5-extract-1,litert,1,"Morgan Stanley Investment Management Inc. (""Licensor""); Morgan Stanley Direct Lending Fund (""Licensee"")","Morgan Stanley Investment Management Inc.
+Morgan Stanley Direct Lending Fund"
+71e4a657-6abc-4f70-8cd5-6a34dcf7e8a4,L5-extract-1,aicore,0,"Morgan Stanley Investment Management Inc. (""Licensor""); Morgan Stanley Direct Lending Fund (""Licensee"")","Morgan Stanley Investment Management Inc.
+Morgan Stanley Direct Lending Fund"
+cf5be8df-128f-4df6-9c72-1246e9ad3524,L5-extract-1,aicore,1,"Morgan Stanley Investment Management Inc. (""Licensor""); Morgan Stanley Direct Lending Fund (""Licensee"")","Morgan Stanley Investment Management Inc.
+Morgan Stanley Direct Lending Fund"
+bdf91f65-fd55-4d35-bf5c-fb3efbb0a9f9,L1-summary-1,aicore,0,,"Here is a summary of the main obligations of the parties based *only* on the provided text:
+
+* **Agreement to the Amendment:** Both PC Quote, Inc. (PCQ) and A.B. Watley, Inc. (ABW) agree to the terms of this amendment effective December 9, 1996.
+* **Scope of Application:** The amendment applies to the original Co-Branding Agreement, its subsidiaries, and related companies of both parties.
+* **Agreement to the Terms:** Both parties formally agree to the specific changes outlined in this amendment.
+* **Formal Acceptance:** The agreement is formalized through the signatures of authorized representatives from both PCQ and ABW.
+* **Governing Context:** The amendment modifies Section 2, Part B of the existing Co-Branding Agreement."
+fa1aa933-44ff-4595-ac1c-2d11a097ab92,L1-summary-1,aicore,1,,"Here is a summary of the main obligations of the parties based *only* on the provided text:
+
+* **Agreement to the Amendment:** Both PC Quote, Inc. (PCQ) and A.B. Watley, Inc. (ABW) agree to the terms of this amendment effective December 9, 1996.
+* **Scope of Application:** The amendment applies to the original Co-Branding Agreement, its subsidiaries, and related companies of both parties.
+* **Agreement to the Terms:** Both parties formally agree to the specific changes outlined in this amendment.
+* **Formal Acceptance:** The agreement is formalized through the signatures of authorized representatives from both PCQ and ABW.
+* **Governing Context:** The amendment modifies Section 2, Part B of the existing Co-Branding Agreement."
+430a7232-8947-4e22-9a30-3710d0ebb9f7,L1-summary-1,litert,0,,"Based *only* on the provided text, it is **not possible** to summarize the main obligations of the parties.
+
+The provided document is an **""AMENDMENT TO SECTION 2, PART B OF THE CO-BRANDING AGREEMENT""** and only states that the amendment is made between PC Quote, Inc. (PCQ) and A.B. Watley, Inc. (ABW) and applies to them and their subsidiaries.
+
+**To summarize the obligations, I would need the actual content of the original Co-Branding Agreement or the specific terms detailed within this Amendment.**"
+07fe7b03-045b-47d5-9a52-e60dc7611077,L1-summary-1,litert,1,,"Based *only* on the provided text, it is **not possible** to summarize the main obligations of the parties.
+
+The provided document is an **""AMENDMENT TO SECTION 2, PART B OF THE CO-BRANDING AGREEMENT""** and only states that the amendment is made between PC Quote, Inc. (PCQ) and A.B. Watley, Inc. (ABW) and applies to them and their subsidiaries.
+
+**To summarize the obligations, I would need the actual content of the original Co-Branding Agreement or the specific terms detailed within this Amendment.**"
+a1e52e3a-a68d-4e27-929d-a3ff0a72bd25,L4-summary-3,litert,0,,"Here are the main obligations of the parties in the Co-Branding Agreement, summarized in five bullet points:
+
+* **mPhase's Use Restrictions:** mPhase must use only the exact Lucent Co-Branding Logo as specified and must strictly adhere to the guidelines in Schedule B regarding logo dimensions, specifications, and review processes.
+* **Protection of Lucent's Rights:** mPhase agrees that its use of the logo benefits Lucent, and it must not adopt any confusingly similar designations to Lucent's marks.
+* **Quality Maintenance:** mPhase must maintain the quality of its Goods associated with the co-branding logo to a level comparable to the current quality of their Goods, and must notify Lucent if this quality is not maintained.
+* **Inspection and Compliance:** mPhase must allow Lucent to inspect approved uses of the logo to ensure compliance, and must promptly notify Lucent of any unauthorized use by third parties.
+* **Agreement Term and Termination:** The agreement is for one year, and either party can terminate it with 30 days' written notice; mPhase must immediately cease use of the logo upon termination."
+7992e349-4f87-47ce-896a-6687b7695f9d,L4-summary-3,litert,1,,"Here are the main obligations of the parties in the Co-Branding Agreement, summarized in five bullet points:
+
+* **mPhase's Use Restrictions:** mPhase must use only the exact Lucent Co-Branding Logo as specified and must strictly adhere to the guidelines in Schedule B regarding logo dimensions, specifications, and review processes.
+* **Protection of Lucent's Rights:** mPhase agrees that its use of the logo benefits Lucent, and it must not adopt any confusingly similar designations to Lucent's marks.
+* **Quality Maintenance:** mPhase must maintain the quality of its Goods associated with the co-branding logo to a level comparable to the current quality of their Goods, and must notify Lucent if this quality is not maintained.
+* **Inspection and Compliance:** mPhase must allow Lucent to inspect approved uses of the logo to ensure compliance, and must promptly notify Lucent of any unauthorized use by third parties.
+* **Agreement Term and Termination:** The agreement is for one year, and either party can terminate it with 30 days' written notice; mPhase must immediately cease use of the logo upon termination."
+5dca55ab-0194-4ff3-98e7-499e9e7674d4,L4-summary-3,aicore,0,,"Here are the main obligations of the parties in the Co-Branding Agreement, summarized in five bullet points:
+
+* **mPhase's Use Restrictions:** mPhase must use only the exact Lucent Co-Branding Logo as shown in Schedule A for its Goods and must strictly adhere to the guidelines in Schedule B regarding logo dimensions, specifications, and review processes.
+* **Lucent's Right to Terminate:** Lucent reserves the right to terminate the Agreement if mPhase's use of the logo adversely affects Lucent's rights to its marks, or if mPhase fails to maintain the quality of its Goods comparable to Lucent's.
+* **No Ownership of Marks:** mPhase agrees that it acquires no rights to the Lucent Co-Branding Logo or Lucent's marks, and any use of the logo benefits Lucent.
+* **Prohibition on Confusion:** mPhase must not adopt any designation confusingly similar to the Lucent Co-Branding Logo or Lucent's marks.
+* **Quality Maintenance and Inspection:** mPhase must maintain the quality of its Goods associated with the logo, and must allow Lucent to inspect approved uses to ensure compliance."
+6aeef21a-887c-48ef-bb51-be97ed9c32e5,L4-summary-3,aicore,1,,"Here are the main obligations of the parties in the Co-Branding Agreement, summarized in five bullet points:
+
+* **mPhase's Use Restrictions:** mPhase must use only the exact Lucent Co-Branding Logo as shown in Schedule A for its Goods and must strictly adhere to the guidelines in Schedule B regarding logo dimensions, specifications, and review processes.
+* **Lucent's Right to Terminate:** Lucent reserves the right to terminate the Agreement if mPhase's use of the logo adversely affects Lucent's rights to its marks, or if mPhase fails to maintain the quality of its Goods comparable to Lucent's.
+* **No Ownership of Marks:** mPhase agrees that it acquires no rights to the Lucent Co-Branding Logo or Lucent's marks, and any use of the logo benefits Lucent.
+* **Prohibition on Confusion:** mPhase must not adopt any designation confusingly similar to the Lucent Co-Branding Logo or Lucent's marks.
+* **Quality Maintenance and Inspection:** mPhase must maintain the quality of its Goods associated with the logo, and must allow Lucent to inspect approved uses to ensure compliance."
+829efb97-ad1e-4807-ba9e-f0677b3b6aea,L5-extract-2,aicore,0,"Equidata, Inc. (“Equidata”); National Credit Report.com, LLC (“Marketing Affiliate”)",
+0f786a2c-0196-4696-9e9c-406db64740b5,L5-extract-2,aicore,1,"Equidata, Inc. (“Equidata”); National Credit Report.com, LLC (“Marketing Affiliate”)",
+1fd58c63-f65e-4715-b134-95382af924ac,L5-extract-2,litert,0,"Equidata, Inc. (“Equidata”); National Credit Report.com, LLC (“Marketing Affiliate”)","Equidata, Inc.
+National Credit Report.com, LLC"
+c31155b8-9f90-41bb-b2ca-63f0afa2b748,L5-extract-2,litert,1,"Equidata, Inc. (“Equidata”); National Credit Report.com, LLC (“Marketing Affiliate”)","Equidata, Inc.
+National Credit Report.com, LLC"
+174dd47b-6a74-4de2-84cc-6bf6f149992e,L3-summary-4,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Prime's Obligation to Fund Project Completion:** Prime absolutely and unconditionally warrants to Guaranty to fund any costs exceeding the available commitments under the Credit Agreement for Project Completion, including interest.
+* **Prime's Obligation in Default:** If Offshore defaults under the Credit Agreement, Prime warrants to Guaranty the assumption of all costs for Project Completion.
+* **Prime's Liquidity Maintenance:** Prime must maintain specific liquidity (unused revolver availability or cash/equivalents) to support the project, with defined rules for how this liquidity can be adjusted based on shareholder advances and repayments.
+* **Project Completion Requirements:** The parties must collectively ensure ""Project Completion,"" which involves obtaining permits, executing construction contracts, completing necessary tests, and ensuring the Project Field is free of encumbrances other than those in favor of Guaranty and Permitted Liens.
+* **Contractual Consequence of Breach:** A breach of any obligation under this Agreement is explicitly stated to result in an Event of Default under the underlying Credit Agreement, allowing Guaranty to pursue its remedies."
+48f489e1-7585-4ce1-969f-156e1a585e80,L3-summary-4,litert,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Prime's Obligation to Fund Project Completion:** Prime absolutely and unconditionally warrants to Guaranty to fund any costs exceeding the available commitments under the Credit Agreement for Project Completion, including interest.
+* **Prime's Obligation in Default:** If Offshore defaults under the Credit Agreement, Prime warrants to Guaranty the assumption of all costs for Project Completion.
+* **Prime's Liquidity Maintenance:** Prime must maintain specific liquidity (unused revolver availability or cash/equivalents) to support the project, with defined rules for how this liquidity can be adjusted based on shareholder advances and repayments.
+* **Project Completion Requirements:** The parties must collectively ensure ""Project Completion,"" which involves obtaining permits, executing construction contracts, completing necessary tests, and ensuring the Project Field is free of encumbrances other than those in favor of Guaranty and Permitted Liens.
+* **Contractual Consequence of Breach:** A breach of any obligation under this Agreement is explicitly stated to result in an Event of Default under the underlying Credit Agreement, allowing Guaranty to pursue its remedies."
+63eae4d5-0950-4b95-bc74-450bd1594303,L3-summary-4,aicore,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Prime's Obligation for Project Completion:** Prime absolutely and unconditionally warrants to Guaranty to fund any costs exceeding the available commitments under the Credit Agreement for the ""Project Completion"" (which involves drilling, installing, and operating facilities for specific wells and pipelines).
+* **Prime's Obligation in Default:** In the event Offshore defaults under the Credit Agreement, Prime must assume all costs for Project Completion.
+* **Liquidity Maintenance by Prime:** Prime must maintain specific liquidity (unused revolver availability or cash equivalents) as required by the Credit Agreement, with specific rules for how this liquidity can be adjusted based on shareholder advances and repayments.
+* **Maintenance of Warranty:** Prime's warranty to Guaranty to fund excess costs for Project Completion remains in effect until every component of Project Completion is satisfied.
+* **Acknowledgement of Default Risk:** Offshore acknowledges that a breach of this Agreement will result in an Event of Default under the Credit Agreement, allowing Guaranty to pursue its remedies."
+d255de8d-f419-4d7a-a202-fdab81360b37,L3-summary-4,aicore,1,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Prime's Obligation for Project Completion:** Prime absolutely and unconditionally warrants to Guaranty to fund any costs exceeding the available commitments under the Credit Agreement for the ""Project Completion"" (which involves drilling, installing, and operating facilities for specific wells and pipelines).
+* **Prime's Obligation in Default:** In the event Offshore defaults under the Credit Agreement, Prime must assume all costs for Project Completion.
+* **Liquidity Maintenance by Prime:** Prime must maintain specific liquidity (unused revolver availability or cash equivalents) as required by the Credit Agreement, with specific rules for how this liquidity can be adjusted based on shareholder advances and repayments.
+* **Maintenance of Warranty:** Prime's warranty to Guaranty to fund excess costs for Project Completion remains in effect until every component of Project Completion is satisfied.
+* **Acknowledgement of Default Risk:** Offshore acknowledges that a breach of this Agreement will result in an Event of Default under the Credit Agreement, allowing Guaranty to pursue its remedies."
+abac462d-e689-43b1-92ee-2917ced7f4c9,L5-summary-2,aicore,0,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" outlined in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation at a rate of \$400 per hour, subject to a 19-hour monthly cap, and in accordance with the Company's payroll schedule.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding all Company Confidential Information and must irrevocably assign all intellectual property (Inventions) developed during the Services to the Company.
+* **Reporting and Cooperation:** The Consultant must keep the Company advised on their progress and prepare written reports as reasonably requested by the Company, with all such reports becoming the Company's sole property.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants that they have no conflicting obligations that would prevent them from fulfilling their duties."
+5b8a0ee2-4531-44da-9ee9-5094a2a2d042,L5-summary-2,aicore,1,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" outlined in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation at a rate of \$400 per hour, subject to a 19-hour monthly cap, and in accordance with the Company's payroll schedule.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding all Company Confidential Information and must irrevocably assign all intellectual property (Inventions) developed during the Services to the Company.
+* **Reporting and Cooperation:** The Consultant must keep the Company advised on their progress and prepare written reports as reasonably requested by the Company, with all such reports becoming the Company's sole property.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants that they have no conflicting obligations that would prevent them from fulfilling their duties."
+79c0ab07-0610-42a6-b556-332424ed4259,L5-summary-2,litert,0,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" detailed in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation as set forth in Exhibit A, at a rate of $400 per hour (with a 19-hour monthly cap), subject to standard payroll and withholding requirements.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding Company's proprietary information and must irrevocably assign all intellectual property (Inventions) conceived or developed during the Services to the Company.
+* **Reporting and Documentation:** The Consultant must keep the Company advised of their progress and prepare written reports on the Services, with all such reports being the sole property of the Company.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants they have no conflicts of interest that would prevent them from fulfilling their obligations under the Agreement."
+c0bbee5c-4a4b-4751-a062-e4c9b2feacbd,L5-summary-2,litert,1,,"Here are the main obligations of the parties in the Consulting Agreement, summarized in five bullet points:
+
+* **Consultant's Obligation to Perform Services:** The Consultant must act as a consultant to the Company, performing the specific ""Services"" detailed in Exhibit A (including business analysis, strategy leadership, marketing management, and pipeline prioritization).
+* **Company's Obligation to Compensate:** The Company agrees to pay the Consultant compensation as set forth in Exhibit A, at a rate of $400 per hour (with a 19-hour monthly cap), subject to standard payroll and withholding requirements.
+* **Confidentiality and Intellectual Property Protection:** The Consultant must maintain strict confidentiality regarding Company's proprietary information and must irrevocably assign all intellectual property (Inventions) conceived or developed during the Services to the Company.
+* **Reporting and Documentation:** The Consultant must keep the Company advised of their progress and prepare written reports on the Services, with all such reports being the sole property of the Company.
+* **Independent Contractor Status and Compliance:** The Consultant must perform the Services as an independent contractor, report all compensation received, and warrants they have no conflicts of interest that would prevent them from fulfilling their obligations under the Agreement."
+d9a51e30-666e-432e-8e08-b3822186d2f5,L3-extract-1,litert,0,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+Blackstone Holdings III GP L.P.
+Blackstone Holdings III GP Management L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+Blackstone Holdings I/II GP L.L.C.
+The Blackstone Group Inc.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+f98652a5-177e-4bce-a4ef-79b9e6af8bb7,L3-extract-1,litert,1,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+Blackstone Holdings III GP L.P.
+Blackstone Holdings III GP Management L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+Blackstone Holdings I/II GP L.L.C.
+The Blackstone Group Inc.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+f7765c64-1bbc-443d-b4dd-2ae20f493fb5,L3-extract-1,aicore,0,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+BLACKSTONE HOLDINGS III GP L.P.
+BLACKSTONE HOLDINGS III GP MANAGEMENT L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+BLACKSTONE HOLDINGS I/II GP L.L.C.
+THE BLACKSTONE GROUP INC.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+e0f8a6c1-d6db-48ec-a555-7e11eafe4485,L3-extract-1,aicore,1,PRAIRIE ECI ACQUIROR LP; PRAIRIE NON-ECI ACQUIROR LP; PRAIRIE VCOC ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR LP; PRAIRIE SECONDARY ACQUIROR E LP; BIP HOLDINGS MANAGER L.L.C.; BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.; BIA GP L.P.; BIA GP L.L.C.; BLACKSTONE HOLDINGS III L.P.,"PRAIRIE ECI ACQUIROR LP
+PRAIRIE NON-ECI ACQUIROR LP
+PRAIRIE VCOC ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR LP
+PRAIRIE SECONDARY ACQUIROR E LP
+BIP HOLDINGS MANAGER L.L.C.
+BLACKSTONE INFRASTRUCTURE ASSOCIATES L.P.
+BIA GP L.P.
+BIA GP L.L.C.
+BLACKSTONE HOLDINGS III L.P.
+BLACKSTONE HOLDINGS III GP L.P.
+BLACKSTONE HOLDINGS III GP MANAGEMENT L.L.C.
+BLACKSTONE HOLDINGS II L.P.
+BLACKSTONE HOLDINGS I/II GP L.L.C.
+THE BLACKSTONE GROUP INC.
+BLACKSTONE GROUP MANAGEMENT L.L.C.
+STEPHEN A. SCHWARZMAN"
+b8687b3d-0751-419f-9c04-384641527f3f,L4-yesno-4,aicore,0,No,no
+c90068f6-84d0-4395-b847-8abdd97d8ba4,L4-yesno-4,aicore,1,No,no
+6b766cf7-d2bb-41b5-841d-4ba0b3af04b7,L4-yesno-4,litert,0,No,no
+aa60dd70-09f8-45db-b283-e50d3f85e11a,L4-yesno-4,litert,1,No,no
+1a0f521c-5ad1-4770-b146-1a3ee1063dc0,L5-extract-3,aicore,0,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+f140c059-4c67-4b2f-b77c-5eacdc90a73d,L5-extract-3,aicore,1,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+6469096e-426b-43aa-87b1-728bf3ff2ea0,L5-extract-3,litert,0,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+982e2ad6-f354-44e8-b131-c1f8dc80d7dc,L5-extract-3,litert,1,"CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY (""CEIS""); XINHUA FINANCIAL NETWORK LIMITED (""XFN"")","CHINA ECONOMIC INFORMATION SERVICE OF XINHUA NEWS AGENCY
+XINHUA FINANCIAL NETWORK LIMITED"
+c66161ef-3bc5-4291-9b4a-fc51db77e2a7,L5-yesno-3,litert,0,Yes,no
+dc94acaf-bff2-45d1-8c48-68448b804843,L5-yesno-3,litert,1,Yes,no
+2d9ba735-999c-4ea5-b041-dd9b39416eac,L5-yesno-3,aicore,0,Yes,no
+b8c37320-d213-49da-8def-05f5d760f5ee,L5-yesno-3,aicore,1,Yes,no
+55f28d43-55bb-4e7b-ae33-c056aa161d35,L1-extract-1,aicore,0,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+d4a1d2ce-bb1d-46d7-a478-8682bfada4d9,L1-extract-1,aicore,1,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+92ea64a1-71ae-4222-89ad-7b635cb94438,L1-extract-1,litert,0,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+e7801309-3cb2-46ea-801e-871a76d8bf71,L1-extract-1,litert,1,"Shelby J. Butterfield (""Co-Trustee"")","Shelby J. Butterfield
+BUTTERFIELD FAMILY TRUST"
+8cb272f0-8728-47e5-b4bb-bdb52ac25328,L4-summary-2,litert,0,,"Here are the main obligations of the parties in the contract, summarized in five bullet points:
+
+* **Professional's Endorsement Obligation:** The Professional must exclusively endorse and use Haley brand apparel (shirts, vests, jackets, etc.) in play, practice, exhibits, clinics, and other media/public events related to men's apparel.
+* **Grant of Image Rights:** The Professional grants the Company the exclusive worldwide right and license to use their name, likeness, and other identifying materials in connection with the promotion, sale, and distribution of Haley apparel.
+* **Availability for Promotional Materials:** The Professional must make themselves available for promotional materials (photos, commercials, events) upon reasonable written request from the Company, for which the Company will cover reasonable travel, lodging, and meal expenses.
+* **Wardrobe Selection:** The Professional has the opportunity to select from semi-annual golf sportswear collections for their wardrobe at the Company's expense, while the Company can place its logo on selected apparel.
+* **Compensation and Term:** The Professional is entitled to specific compensation (details in Section 3, not fully detailed here) and the agreement is subject to a defined term, with provisions for termination if the Professional becomes a non-exempt PGA Tour player or if"
