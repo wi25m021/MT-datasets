@@ -1,0 +1,223 @@
+{
+  "session_id": "20261209-152206-sustained",
+  "schema_version": 1,
+  "mode": "collect",
+  "preset": "sustained",
+  "started_at": "2026-12-09T14:22:06.977Z",
+  "started_elapsed_ms": 3254621,
+  "protocol": {
+    "backends": [
+      "litert"
+    ],
+    "repetitions": 2,
+    "warmup": true,
+    "prompt_limit": null,
+    "prompt_ids": null,
+    "max_cycles": null,
+    "time_cap_min": 20,
+    "stop_thermal_status": 3,
+    "cool_gate_headroom": null,
+    "cool_gate_max_wait_min": 20,
+    "preheat_min": 0,
+    "preheat_backend": "litert",
+    "cooldown_probe_interval_min": 3,
+    "cooldown_max_min": 30,
+    "cooldown_between_cycles": false,
+    "battery_floor_pct": 30,
+    "inter_run_gap_ms": 1500,
+    "gap_fraction_of_run": 0.25,
+    "idle_settle_ms": 5000,
+    "idle_measure_ms": 20000,
+    "idle_max_age_min": 5,
+    "shuffle_seed": 42,
+    "max_attempts": 6,
+    "allow_plugged": false,
+    "stall_timeout_ms": 60000,
+    "total_timeout_ms": 180000
+  },
+  "generation": {
+    "max_output_tokens": 256,
+    "top_k": 1,
+    "top_p": 1,
+    "temperature": 0,
+    "seed": 42
+  },
+  "suite": {
+    "id": "cuad_v4",
+    "sha256": "4aaa1f88d9adbdc6035fd9cf4159ae63ca1a6ea769cf0ca313cc08c24f717e0a",
+    "prompt_ids": [
+      "L1-yesno-1",
+      "L1-extract-1",
+      "L1-summary-1",
+      "L2-yesno-1",
+      "L2-extract-1",
+      "L2-summary-1",
+      "L3-yesno-1",
+      "L3-extract-1",
+      "L3-summary-1",
+      "L4-yesno-1",
+      "L4-extract-1",
+      "L4-summary-1",
+      "L5-yesno-1",
+      "L5-extract-1",
+      "L5-summary-1",
+      "L1-yesno-2",
+      "L1-extract-2",
+      "L1-summary-2",
+      "L2-yesno-2",
+      "L2-extract-2",
+      "L2-summary-2",
+      "L3-yesno-2",
+      "L3-extract-2",
+      "L3-summary-2",
+      "L4-yesno-2",
+      "L4-extract-2",
+      "L4-summary-2",
+      "L5-yesno-2",
+      "L5-extract-2",
+      "L5-summary-2",
+      "L1-yesno-3",
+      "L1-extract-3",
+      "L1-summary-3",
+      "L2-yesno-3",
+      "L2-extract-3",
+      "L2-summary-3",
+      "L3-yesno-3",
+      "L3-extract-3",
+      "L3-summary-3",
+      "L4-yesno-3",
+      "L4-extract-3",
+      "L4-summary-3",
+      "L5-yesno-3",
+      "L5-extract-3",
+      "L5-summary-3",
+      "L1-yesno-4",
+      "L1-extract-4",
+      "L1-summary-4",
+      "L2-yesno-4",
+      "L2-extract-4",
+      "L2-summary-4",
+      "L3-yesno-4",
+      "L3-extract-4",
+      "L3-summary-4",
+      "L4-yesno-4",
+      "L4-extract-4",
+      "L4-summary-4",
+      "L5-yesno-4",
+      "L5-extract-4",
+      "L5-summary-4"
+    ]
+  },
+  "energy": {
+    "current_sign": -1,
+    "current_scale_to_ua": 1,
+    "gauge_lag_ms": 500,
+    "calibrated_at": "2026-12-08T22:17:59.799Z",
+    "voltage_source": "battery_changed_broadcast",
+    "sample_interval_ms": 100
+  },
+  "conditions_start": {
+    "battery_pct": 100,
+    "plugged": 0,
+    "is_charging": false,
+    "airplane_mode": true,
+    "power_save_mode": false,
+    "thermal_status": 0,
+    "thermal_headroom": 0.520393431186676,
+    "battery_temp_c": 29.8,
+    "mem_available_kb": 5736840,
+    "screen_brightness_override": 0.30000001192092896,
+    "placement": "stand, no case"
+  },
+  "device": {
+    "manufacturer": "Google",
+    "model": "Pixel 10",
+    "device": "frankel",
+    "soc_manufacturer": "Google",
+    "soc_model": "Tensor G5",
+    "android_release": "17",
+    "sdk_int": 37,
+    "build_fingerprint": "google\/frankel\/frankel:17\/CP3A.261005.005\/16271449:user\/release-keys",
+    "security_patch": "2026-10-05",
+    "supported_abis": [
+      "arm64-v8a"
+    ],
+    "page_size_bytes": 4096,
+    "cpu_cores": 8,
+    "mem_total_kb": 11840768,
+    "app_version_name": "1.0",
+    "app_version_code": 1,
+    "voltage_source": "battery_changed_broadcast"
+  },
+  "app": {
+    "version_name": "1.0",
+    "version_code": 1,
+    "git_sha": "b3409d9ff90f",
+    "git_dirty": false
+  },
+  "backends": {
+    "litert": {
+      "model_id": "gemma-4-E2B-it_Google_Tensor_G5.litertlm",
+      "accelerator": "npu",
+      "token_limit": 4096,
+      "sdk": "com.google.ai.edge.litertlm:litertlm-android:0.20.1",
+      "npu_runtime": "com.google.ai.edge.litert:litert-npu-runtime-google-tensor:2.4.1",
+      "model_size_bytes": 3206299658,
+      "max_num_tokens": 4096,
+      "engine_init_ms": 1884,
+      "min_temperature": 0.01
+    }
+  },
+  "idle_segments": [
+    {
+      "id": "20261209-152206-sustained-idle01",
+      "from_elapsed_ms": 3259668,
+      "to_elapsed_ms": 3279672,
+      "median_power_w": 0.48876217200000005
+    },
+    {
+      "id": "20261209-152206-sustained-idle02",
+      "from_elapsed_ms": 3617183,
+      "to_elapsed_ms": 3637185,
+      "median_power_w": 0.495151251
+    },
+    {
+      "id": "20261209-152206-sustained-idle03",
+      "from_elapsed_ms": 3961344,
+      "to_elapsed_ms": 3981346,
+      "median_power_w": 0.461000628
+    },
+    {
+      "id": "20261209-152206-sustained-idle04",
+      "from_elapsed_ms": 4289901,
+      "to_elapsed_ms": 4309905,
+      "median_power_w": 0.44392750200000003
+    },
+    {
+      "id": "20261209-152206-sustained-idle05",
+      "from_elapsed_ms": 4494073,
+      "to_elapsed_ms": 4514075,
+      "median_power_w": 0.43839735
+    }
+  ],
+  "status": "completed",
+  "end_reason": "time_cap",
+  "ended_at": "2026-12-09T14:43:06.457Z",
+  "runs_ok": 171,
+  "runs_failed": 0,
+  "blocks": 57,
+  "model_id_end": {
+    "litert": "gemma-4-E2B-it_Google_Tensor_G5.litertlm"
+  },
+  "conditions_end": {
+    "battery_pct": 100,
+    "plugged": 0,
+    "is_charging": false,
+    "airplane_mode": true,
+    "power_save_mode": false,
+    "thermal_status": 0,
+    "thermal_headroom": 0.6285206079483032,
+    "battery_temp_c": 33.8,
+    "mem_available_kb": 4548424
+  }
+}
