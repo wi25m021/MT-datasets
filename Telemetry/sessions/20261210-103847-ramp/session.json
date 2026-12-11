@@ -1,0 +1,348 @@
+{
+  "session_id": "20261210-103847-ramp",
+  "schema_version": 1,
+  "mode": "collect",
+  "preset": "ramp",
+  "started_at": "2026-12-10T09:38:47.593Z",
+  "started_elapsed_ms": 72655237,
+  "protocol": {
+    "backends": [
+      "aicore",
+      "litert"
+    ],
+    "repetitions": 1,
+    "warmup": true,
+    "prompt_limit": null,
+    "prompt_ids": null,
+    "max_cycles": null,
+    "time_cap_min": 120,
+    "stop_thermal_status": 3,
+    "cool_gate_headroom": null,
+    "cool_gate_max_wait_min": 20,
+    "preheat_min": 0,
+    "preheat_backend": "litert",
+    "cooldown_probe_interval_min": 3,
+    "cooldown_max_min": 30,
+    "cooldown_between_cycles": true,
+    "battery_floor_pct": 30,
+    "inter_run_gap_ms": 1500,
+    "gap_fraction_of_run": 0.25,
+    "idle_settle_ms": 5000,
+    "idle_measure_ms": 20000,
+    "idle_max_age_min": 5,
+    "shuffle_seed": 42,
+    "max_attempts": 6,
+    "allow_plugged": false,
+    "stall_timeout_ms": 60000,
+    "total_timeout_ms": 180000
+  },
+  "generation": {
+    "max_output_tokens": 256,
+    "top_k": 1,
+    "top_p": 1,
+    "temperature": 0,
+    "seed": 42
+  },
+  "suite": {
+    "id": "cuad_v4",
+    "sha256": "4aaa1f88d9adbdc6035fd9cf4159ae63ca1a6ea769cf0ca313cc08c24f717e0a",
+    "prompt_ids": [
+      "L1-yesno-1",
+      "L1-extract-1",
+      "L1-summary-1",
+      "L2-yesno-1",
+      "L2-extract-1",
+      "L2-summary-1",
+      "L3-yesno-1",
+      "L3-extract-1",
+      "L3-summary-1",
+      "L4-yesno-1",
+      "L4-extract-1",
+      "L4-summary-1",
+      "L5-yesno-1",
+      "L5-extract-1",
+      "L5-summary-1",
+      "L1-yesno-2",
+      "L1-extract-2",
+      "L1-summary-2",
+      "L2-yesno-2",
+      "L2-extract-2",
+      "L2-summary-2",
+      "L3-yesno-2",
+      "L3-extract-2",
+      "L3-summary-2",
+      "L4-yesno-2",
+      "L4-extract-2",
+      "L4-summary-2",
+      "L5-yesno-2",
+      "L5-extract-2",
+      "L5-summary-2",
+      "L1-yesno-3",
+      "L1-extract-3",
+      "L1-summary-3",
+      "L2-yesno-3",
+      "L2-extract-3",
+      "L2-summary-3",
+      "L3-yesno-3",
+      "L3-extract-3",
+      "L3-summary-3",
+      "L4-yesno-3",
+      "L4-extract-3",
+      "L4-summary-3",
+      "L5-yesno-3",
+      "L5-extract-3",
+      "L5-summary-3",
+      "L1-yesno-4",
+      "L1-extract-4",
+      "L1-summary-4",
+      "L2-yesno-4",
+      "L2-extract-4",
+      "L2-summary-4",
+      "L3-yesno-4",
+      "L3-extract-4",
+      "L3-summary-4",
+      "L4-yesno-4",
+      "L4-extract-4",
+      "L4-summary-4",
+      "L5-yesno-4",
+      "L5-extract-4",
+      "L5-summary-4"
+    ]
+  },
+  "energy": {
+    "current_sign": -1,
+    "current_scale_to_ua": 1,
+    "gauge_lag_ms": 500,
+    "calibrated_at": "2026-12-10T09:38:47.584Z",
+    "voltage_source": "battery_changed_broadcast",
+    "sample_interval_ms": 100
+  },
+  "conditions_start": {
+    "battery_pct": 95,
+    "plugged": 0,
+    "is_charging": false,
+    "airplane_mode": true,
+    "power_save_mode": false,
+    "thermal_status": 0,
+    "thermal_headroom": 0.2813946306705475,
+    "battery_temp_c": 19.6,
+    "mem_available_kb": 5398320,
+    "screen_brightness_override": 0.30000001192092896,
+    "placement": "stand, no case"
+  },
+  "device": {
+    "manufacturer": "Google",
+    "model": "Pixel 10",
+    "device": "frankel",
+    "soc_manufacturer": "Google",
+    "soc_model": "Tensor G5",
+    "android_release": "17",
+    "sdk_int": 37,
+    "build_fingerprint": "google\/frankel\/frankel:17\/CP3A.261005.005\/16271449:user\/release-keys",
+    "security_patch": "2026-10-05",
+    "supported_abis": [
+      "arm64-v8a"
+    ],
+    "page_size_bytes": 4096,
+    "cpu_cores": 8,
+    "mem_total_kb": 11840768,
+    "app_version_name": "1.0",
+    "app_version_code": 1,
+    "voltage_source": "battery_changed_broadcast"
+  },
+  "app": {
+    "version_name": "1.0",
+    "version_code": 1,
+    "git_sha": "b3409d9ff90f",
+    "git_dirty": false
+  },
+  "backends": {
+    "aicore": {
+      "model_id": "nano-v4-full",
+      "accelerator": "managed",
+      "token_limit": 32768,
+      "sdk": "com.google.mlkit:genai-prompt:1.0.0",
+      "model_release_stage": "STABLE",
+      "model_preference": "FULL",
+      "aicore_version_name": "26.10.15.12.release.prod_aicore_20261015.00_RC12",
+      "aicore_version_code": 545657,
+      "available_features": "SYSTEM_PROMPT,THINKING_MODE,PREFIX_CACHING,STRUCTURED_OUTPUT,FUNCTION_CALLING",
+      "caching_available": true,
+      "thinking_available": true,
+      "thinking_enabled": false,
+      "count_tokens_overhead": 8
+    },
+    "litert": {
+      "model_id": "gemma-4-E2B-it_Google_Tensor_G5.litertlm",
+      "accelerator": "npu",
+      "token_limit": 4096,
+      "sdk": "com.google.ai.edge.litertlm:litertlm-android:0.20.1",
+      "npu_runtime": "com.google.ai.edge.litert:litert-npu-runtime-google-tensor:2.4.1",
+      "model_size_bytes": 3206299658,
+      "max_num_tokens": 4096,
+      "engine_init_ms": 1764,
+      "min_temperature": 0.01
+    }
+  },
+  "idle_segments": [
+    {
+      "id": "20261210-103847-ramp-idle01",
+      "from_elapsed_ms": 72660281,
+      "to_elapsed_ms": 72680284,
+      "median_power_w": 0.386707204
+    },
+    {
+      "id": "20261210-103847-ramp-idle02",
+      "from_elapsed_ms": 73001381,
+      "to_elapsed_ms": 73021385,
+      "median_power_w": 0.37305251700000003
+    },
+    {
+      "id": "20261210-103847-ramp-idle03",
+      "from_elapsed_ms": 73341483,
+      "to_elapsed_ms": 73361486,
+      "median_power_w": 0.40022724000000004
+    },
+    {
+      "id": "20261210-103847-ramp-idle04",
+      "from_elapsed_ms": 73671479,
+      "to_elapsed_ms": 73691482,
+      "median_power_w": 0.401342856
+    },
+    {
+      "id": "20261210-103847-ramp-idle05",
+      "from_elapsed_ms": 73997943,
+      "to_elapsed_ms": 74017946,
+      "median_power_w": 0.39363849
+    },
+    {
+      "id": "20261210-103847-ramp-idle06",
+      "from_elapsed_ms": 74340277,
+      "to_elapsed_ms": 74360280,
+      "median_power_w": 0.37712500000000004
+    },
+    {
+      "id": "20261210-103847-ramp-idle07",
+      "from_elapsed_ms": 74812762,
+      "to_elapsed_ms": 74832764,
+      "median_power_w": 0.43722441
+    },
+    {
+      "id": "20261210-103847-ramp-idle08",
+      "from_elapsed_ms": 75220028,
+      "to_elapsed_ms": 75240031,
+      "median_power_w": 0.433761424
+    },
+    {
+      "id": "20261210-103847-ramp-idle09",
+      "from_elapsed_ms": 75646627,
+      "to_elapsed_ms": 75666630,
+      "median_power_w": 0.423082226
+    },
+    {
+      "id": "20261210-103847-ramp-idle10",
+      "from_elapsed_ms": 76114160,
+      "to_elapsed_ms": 76134163,
+      "median_power_w": 0.423082226
+    },
+    {
+      "id": "20261210-103847-ramp-idle11",
+      "from_elapsed_ms": 76456771,
+      "to_elapsed_ms": 76476774,
+      "median_power_w": 0.44753692500000003
+    },
+    {
+      "id": "20261210-103847-ramp-idle12",
+      "from_elapsed_ms": 76783379,
+      "to_elapsed_ms": 76803381,
+      "median_power_w": 0.45563096700000005
+    },
+    {
+      "id": "20261210-103847-ramp-idle13",
+      "from_elapsed_ms": 77110077,
+      "to_elapsed_ms": 77130079,
+      "median_power_w": 0.47092756500000005
+    },
+    {
+      "id": "20261210-103847-ramp-idle14",
+      "from_elapsed_ms": 77437759,
+      "to_elapsed_ms": 77457762,
+      "median_power_w": 0.46706144000000005
+    },
+    {
+      "id": "20261210-103847-ramp-idle15",
+      "from_elapsed_ms": 77781993,
+      "to_elapsed_ms": 77801994,
+      "median_power_w": 0.44718432
+    },
+    {
+      "id": "20261210-103847-ramp-idle16",
+      "from_elapsed_ms": 78251302,
+      "to_elapsed_ms": 78271304,
+      "median_power_w": 0.43021663200000004
+    },
+    {
+      "id": "20261210-103847-ramp-idle17",
+      "from_elapsed_ms": 78658567,
+      "to_elapsed_ms": 78678569,
+      "median_power_w": 0.419989794
+    },
+    {
+      "id": "20261210-103847-ramp-idle18",
+      "from_elapsed_ms": 79085030,
+      "to_elapsed_ms": 79105033,
+      "median_power_w": 0.445813236
+    },
+    {
+      "id": "20261210-103847-ramp-idle19",
+      "from_elapsed_ms": 79552519,
+      "to_elapsed_ms": 79572522,
+      "median_power_w": 0.42930257400000005
+    },
+    {
+      "id": "20261210-103847-ramp-idle20",
+      "from_elapsed_ms": 79878406,
+      "to_elapsed_ms": 79898409,
+      "median_power_w": 0.453158589
+    },
+    {
+      "id": "20261210-103847-ramp-idle21",
+      "from_elapsed_ms": 80323200,
+      "to_elapsed_ms": 80343202,
+      "median_power_w": 0.412549467
+    },
+    {
+      "id": "20261210-103847-ramp-idle22",
+      "from_elapsed_ms": 80750509,
+      "to_elapsed_ms": 80770511,
+      "median_power_w": 0.4298406
+    },
+    {
+      "id": "20261210-103847-ramp-idle23",
+      "from_elapsed_ms": 81158405,
+      "to_elapsed_ms": 81178406,
+      "median_power_w": 0.43640520000000005
+    }
+  ],
+  "status": "stopped",
+  "end_reason": "stopped by user",
+  "ended_at": "2026-12-10T12:03:08.236Z",
+  "runs_ok": 628,
+  "runs_failed": 0,
+  "blocks": 314,
+  "model_id_end": {
+    "aicore": "nano-v4-full",
+    "litert": "gemma-4-E2B-it_Google_Tensor_G5.litertlm"
+  },
+  "conditions_end": {
+    "battery_pct": 80,
+    "plugged": 0,
+    "is_charging": false,
+    "airplane_mode": true,
+    "power_save_mode": false,
+    "thermal_status": 0,
+    "thermal_headroom": 0.4256778657436371,
+    "battery_temp_c": 28,
+    "mem_available_kb": 4331232
+  }
+}

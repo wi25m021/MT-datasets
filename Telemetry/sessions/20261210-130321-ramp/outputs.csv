@@ -1,0 +1,45 @@
+run_id,prompt_id,backend,repetition,expected_answer,output_text
+c7a534bb-cb31-415a-b5e6-bd5379564756,L1-yesno-3,aicore,0,No,no
+3959cd98-733a-4466-9761-da2bdff01b0a,L1-yesno-3,aicore,1,No,no
+8dde3350-a0d5-4a4c-a323-1c216b2af461,L1-yesno-3,litert,0,No,no
+3d623b7e-84c5-4f0b-b4f0-d110e8d8115f,L1-yesno-3,litert,1,No,no
+84e136ee-2ca7-4832-98ce-4fd9b692d1e5,L3-yesno-2,litert,0,No,no
+9c485531-508d-494f-bd54-61b20b244ea0,L3-yesno-2,litert,1,No,no
+c8c9d1e1-9fb7-4106-99e7-fcc77ee5559e,L3-yesno-2,aicore,0,No,no
+8bb8f972-5cdc-45f5-b7eb-99e9107c5936,L3-yesno-2,aicore,1,No,no
+0cd4e0c6-dac5-4583-ae69-83f2fd00403e,L1-summary-4,aicore,0,,"Based on the provided text, which is a **Second Amendment** to a Co-Branding Agreement, the document itself does not detail the *main obligations* of the parties. Instead, it focuses on **modifying** existing terms.
+
+Therefore, the summary of the *obligations* is inferred from the purpose of the amendment:
+
+* **Modify Existing Agreement:** The primary purpose of this amendment is to further amend and modify specific provisions of the original Co-Branding Agreement.
+* **Adopt New Terms:** The parties are agreeing to adopt the new language inserted in place of the deleted Section 2. A. and B.
+* **Supremacy Clause:** Any provision in this Second Amendment that conflicts with the original Agreement will prevail and govern.
+* **Ratification of Original Terms:** All other terms and provisions of the original Agreement remain ratified and confirmed.
+* **Execution:** The parties are formally executing this amendment to bind themselves to the new terms."
+7455165c-e928-460c-8314-97205bfefca0,L1-summary-4,aicore,1,,"Based on the provided text, which is a **Second Amendment** to a Co-Branding Agreement, the document itself does not detail the *main obligations* of the parties. Instead, it focuses on **modifying** existing terms.
+
+Therefore, the summary of the *obligations* is inferred from the purpose of the amendment:
+
+* **Modify Existing Agreement:** The primary purpose of this amendment is to further amend and modify specific provisions of the original Co-Branding Agreement.
+* **Adopt New Terms:** The parties are agreeing to adopt the new language inserted in place of the deleted Section 2. A. and B.
+* **Supremacy Clause:** Any provision in this Second Amendment that conflicts with the original Agreement will prevail and govern.
+* **Ratification of Original Terms:** All other terms and provisions of the original Agreement remain ratified and confirmed.
+* **Execution:** The parties are formally executing this amendment to bind themselves to the new terms."
+7515706a-6d62-4dae-9592-3c1cd4a15ed3,L1-summary-4,litert,0,,"Based on the provided text, which is a **Second Amendment to a Co-Branding Agreement**, the main obligations of the parties are not detailed in the excerpt itself. This amendment primarily focuses on **modifying** existing terms of the original agreement.
+
+Therefore, the summary of the *main obligations* is limited to what the amendment *does* to the existing agreement:
+
+* **To modify specific provisions:** The primary purpose of this amendment is to alter certain sections (specifically Section 2. A. and B. of the original Agreement).
+* **To establish governing terms:** The parties agree that the terms of this Second Amendment will prevail if they conflict with the original Co-Branding Agreement.
+* **To ratify the original agreement:** All other provisions of the original Co-Branding Agreement remain in effect unless specifically changed by this Amendment.
+* **To agree to the changes:** Both PC QUOTE, INC. and A.B. Watley, Inc. are formally agreeing to the specific changes outlined in the inserted language (indicated by `[***]`).
+* **To execute the amendment:** Both parties must sign and execute this document to make the modifications legally binding."
+aba7da57-bd53-4eeb-9564-bf220ddb74c6,L1-summary-4,litert,1,,"Based on the provided text, which is a **Second Amendment to a Co-Branding Agreement**, the main obligations of the parties are not detailed in the excerpt itself. This amendment primarily focuses on **modifying** existing terms of the original agreement.
+
+Therefore, the summary of the *main obligations* is limited to what the amendment *does* to the existing agreement:
+
+* **To modify specific provisions:** The primary purpose of this amendment is to alter certain sections (specifically Section 2. A. and B. of the original Agreement).
+* **To establish governing terms:** The parties agree that the terms of this Second Amendment will prevail if they conflict with the original Co-Branding Agreement.
+* **To ratify the original agreement:** All other provisions of the original Co-Branding Agreement remain in effect unless specifically changed by this Amendment.
+* **To agree to the changes:** Both PC QUOTE, INC. and A.B. Watley, Inc. are formally agreeing to the specific changes outlined in the inserted language (indicated by `[***]`).
+* **To execute the amendment:** Both parties must sign and execute this document to make the modifications legally binding."
